@@ -58,8 +58,14 @@ const fitSize = (rows: TLWord[][]) => {
  * the word being spoken pops slightly. Sits in the safe band above
  * Instagram's bottom UI. `hideIds` skips lines that are already big on screen.
  */
-export const EpisodeSubtitles: React.FC<{lines: TLLine[]; hideIds?: string[]; top?: number | ((frame: number) => number)}> = ({lines, hideIds = [], top: topProp = 1290}) => {
+export const EpisodeSubtitles: React.FC<{lines: TLLine[]; hideIds?: string[]; top?: number | ((frame: number) => number); hideRanges?: Array<[number, number]>}> = ({
+  lines,
+  hideIds = [],
+  top: topProp = 1290,
+  hideRanges = [],
+}) => {
   const f = useCurrentFrame();
+  if (hideRanges.some(([a, b]) => f >= a && f < b)) return null;
   const top = typeof topProp === 'function' ? topProp(f) : topProp;
   const line = lines.find((l) => f >= l.from - 3 && f < l.from + l.durationInFrames + 8);
   if (!line || hideIds.includes(line.id)) return null;

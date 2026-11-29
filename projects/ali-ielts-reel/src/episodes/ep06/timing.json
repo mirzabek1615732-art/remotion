@@ -1,0 +1,752 @@
+{
+ "lines": [
+  {
+   "id": "l01",
+   "file": "ep06/vo/l01.wav",
+   "duration": 1.237,
+   "placeholder": false,
+   "alignScore": 0.895,
+   "words": [
+    {
+     "text": "MANA",
+     "start": 0.101,
+     "end": 0.345
+    },
+    {
+     "text": "BU",
+     "start": 0.649,
+     "end": 0.75
+    },
+    {
+     "text": "ALI!",
+     "start": 0.872,
+     "end": 1.075
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "file": "ep06/vo/l02.wav",
+   "duration": 1.331,
+   "placeholder": false,
+   "alignScore": 0.903,
+   "words": [
+    {
+     "text": "Yangi",
+     "start": 0.081,
+     "end": 0.363
+    },
+    {
+     "text": "yil",
+     "start": 0.444,
+     "end": 0.585
+    },
+    {
+     "text": "yaqinlashdi!",
+     "start": 0.625,
+     "end": 1.169
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "file": "ep06/vo/l03.wav",
+   "duration": 3.667,
+   "placeholder": false,
+   "alignScore": 0.979,
+   "words": [
+    {
+     "text": "Kimdir",
+     "start": 0.02,
+     "end": 0.321
+    },
+    {
+     "text": "telefon,",
+     "start": 0.381,
+     "end": 0.882
+    },
+    {
+     "text": "kimdir",
+     "start": 1.142,
+     "end": 1.443
+    },
+    {
+     "text": "pul,",
+     "start": 1.563,
+     "end": 1.804
+    },
+    {
+     "text": "kimdir",
+     "start": 2.164,
+     "end": 2.445
+    },
+    {
+     "text": "yangi",
+     "start": 2.545,
+     "end": 2.805
+    },
+    {
+     "text": "kiyim",
+     "start": 2.846,
+     "end": 3.086
+    },
+    {
+     "text": "so‘rayapti.",
+     "start": 3.126,
+     "end": 3.547
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "file": "ep06/vo/l04.wav",
+   "duration": 1.755,
+   "placeholder": false,
+   "alignScore": 0.935,
+   "words": [
+    {
+     "text": "Lekin",
+     "start": 0.101,
+     "end": 0.464
+    },
+    {
+     "text": "Ali-chi?",
+     "start": 1.332,
+     "end": 1.654
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "file": "ep06/vo/l05.wav",
+   "duration": 2.344,
+   "placeholder": false,
+   "alignScore": 0.849,
+   "words": [
+    {
+     "text": "Ali",
+     "start": 0.061,
+     "end": 0.222
+    },
+    {
+     "text": "Qorbobodan",
+     "start": 0.263,
+     "end": 0.808
+    },
+    {
+     "text": "faqat",
+     "start": 0.93,
+     "end": 1.192
+    },
+    {
+     "text": "bitta",
+     "start": 1.354,
+     "end": 1.657
+    },
+    {
+     "text": "narsa",
+     "start": 1.697,
+     "end": 1.92
+    },
+    {
+     "text": "so‘radi...",
+     "start": 1.96,
+     "end": 2.263
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "file": "ep06/vo/a01.wav",
+   "duration": 1.681,
+   "placeholder": false,
+   "alignScore": 0.689,
+   "words": [
+    {
+     "text": "IELTS",
+     "start": 0.101,
+     "end": 0.527
+    },
+    {
+     "text": "8.0!",
+     "start": 1.033,
+     "end": 1.56
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "file": "ep06/vo/a02.wav",
+   "duration": 5.592,
+   "placeholder": false,
+   "alignScore": 0.905,
+   "words": [
+    {
+     "text": "“Qorbobo,",
+     "start": 0.02,
+     "end": 0.421
+    },
+    {
+     "text": "menga",
+     "start": 0.802,
+     "end": 1.082
+    },
+    {
+     "text": "bu",
+     "start": 1.142,
+     "end": 1.203
+    },
+    {
+     "text": "yil",
+     "start": 1.263,
+     "end": 1.403
+    },
+    {
+     "text": "IELTS",
+     "start": 1.624,
+     "end": 1.884
+    },
+    {
+     "text": "8.0",
+     "start": 1.984,
+     "end": 2.325
+    },
+    {
+     "text": "olib",
+     "start": 2.385,
+     "end": 2.546
+    },
+    {
+     "text": "keling.",
+     "start": 2.586,
+     "end": 2.826
+    },
+    {
+     "text": "Iloji",
+     "start": 3.207,
+     "end": 3.488
+    },
+    {
+     "text": "bo‘lsa,",
+     "start": 3.528,
+     "end": 3.808
+    },
+    {
+     "text": "Speaking",
+     "start": 4.069,
+     "end": 4.47
+    },
+    {
+     "text": "ham",
+     "start": 4.51,
+     "end": 4.65
+    },
+    {
+     "text": "balandroq",
+     "start": 4.69,
+     "end": 5.151
+    },
+    {
+     "text": "bo‘lsin!”",
+     "start": 5.191,
+     "end": 5.532
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "file": "ep06/vo/l08.wav",
+   "duration": 0.895,
+   "placeholder": false,
+   "alignScore": 0.956,
+   "words": [
+    {
+     "text": "QORBOBO",
+     "start": 0.02,
+     "end": 0.407
+    },
+    {
+     "text": "KELDI!",
+     "start": 0.468,
+     "end": 0.753
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "file": "ep06/vo/l09.wav",
+   "duration": 2.135,
+   "placeholder": false,
+   "alignScore": 0.911,
+   "words": [
+    {
+     "text": "Ali",
+     "start": 0.04,
+     "end": 0.201
+    },
+    {
+     "text": "sovg‘a",
+     "start": 0.342,
+     "end": 0.604
+    },
+    {
+     "text": "qutisini",
+     "start": 0.645,
+     "end": 0.987
+    },
+    {
+     "text": "hayajon",
+     "start": 1.088,
+     "end": 1.511
+    },
+    {
+     "text": "bilan",
+     "start": 1.531,
+     "end": 1.712
+    },
+    {
+     "text": "ochdi.",
+     "start": 1.793,
+     "end": 2.034
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "file": "ep06/vo/l10.wav",
+   "duration": 1.9,
+   "placeholder": false,
+   "alignScore": 0.846,
+   "words": [
+    {
+     "text": "Lekin",
+     "start": 0.081,
+     "end": 0.364
+    },
+    {
+     "text": "ichida",
+     "start": 0.465,
+     "end": 0.708
+    },
+    {
+     "text": "sertifikat",
+     "start": 0.788,
+     "end": 1.274
+    },
+    {
+     "text": "yo‘q",
+     "start": 1.354,
+     "end": 1.557
+    },
+    {
+     "text": "edi!",
+     "start": 1.617,
+     "end": 1.759
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "file": "ep06/vo/l11.wav",
+   "duration": 0.972,
+   "placeholder": false,
+   "alignScore": 0.736,
+   "words": [
+    {
+     "text": "Grammar",
+     "start": 0.101,
+     "end": 0.466
+    },
+    {
+     "text": "kitobi...",
+     "start": 0.506,
+     "end": 0.851
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "file": "ep06/vo/l12.wav",
+   "duration": 1.002,
+   "placeholder": false,
+   "alignScore": 0.784,
+   "words": [
+    {
+     "text": "Reading",
+     "start": 0.082,
+     "end": 0.389
+    },
+    {
+     "text": "mashqlari...",
+     "start": 0.429,
+     "end": 0.92
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "file": "ep06/vo/l13.wav",
+   "duration": 1.386,
+   "placeholder": false,
+   "alignScore": 0.876,
+   "words": [
+    {
+     "text": "Listening",
+     "start": 0.08,
+     "end": 0.442
+    },
+    {
+     "text": "uchun",
+     "start": 0.502,
+     "end": 0.723
+    },
+    {
+     "text": "quloqchin...",
+     "start": 0.803,
+     "end": 1.286
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "file": "ep06/vo/l14.wav",
+   "duration": 2.324,
+   "placeholder": false,
+   "alignScore": 0.877,
+   "words": [
+    {
+     "text": "Va",
+     "start": 0.081,
+     "end": 0.162
+    },
+    {
+     "text": "bitta",
+     "start": 0.263,
+     "end": 0.505
+    },
+    {
+     "text": "yozuv:",
+     "start": 0.546,
+     "end": 0.808
+    },
+    {
+     "text": "“Har",
+     "start": 1.374,
+     "end": 1.576
+    },
+    {
+     "text": "kuni",
+     "start": 1.616,
+     "end": 1.798
+    },
+    {
+     "text": "shug‘ullan!”",
+     "start": 1.859,
+     "end": 2.243
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "file": "ep06/vo/a03.wav",
+   "duration": 2.126,
+   "placeholder": false,
+   "alignScore": 0.874,
+   "words": [
+    {
+     "text": "“Qorbobo,",
+     "start": 0.02,
+     "end": 0.461
+    },
+    {
+     "text": "IELTS",
+     "start": 0.942,
+     "end": 1.243
+    },
+    {
+     "text": "8.0",
+     "start": 1.303,
+     "end": 1.684
+    },
+    {
+     "text": "qani?!”",
+     "start": 1.745,
+     "end": 1.965
+    }
+   ]
+  },
+  {
+   "id": "q01",
+   "file": "ep06/vo/q01.wav",
+   "duration": 4.252,
+   "placeholder": false,
+   "alignScore": 0.861,
+   "words": [
+    {
+     "text": "“Bolam,",
+     "start": 0.12,
+     "end": 0.461
+    },
+    {
+     "text": "men",
+     "start": 0.903,
+     "end": 1.083
+    },
+    {
+     "text": "Qorboboman,",
+     "start": 1.203,
+     "end": 1.926
+    },
+    {
+     "text": "IELTS",
+     "start": 2.607,
+     "end": 2.888
+    },
+    {
+     "text": "examiner",
+     "start": 2.948,
+     "end": 3.47
+    },
+    {
+     "text": "emasman!”",
+     "start": 3.61,
+     "end": 4.132
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "file": "ep06/vo/a04.wav",
+   "duration": 3.873,
+   "placeholder": false,
+   "alignScore": 0.877,
+   "words": [
+    {
+     "text": "“Unda",
+     "start": 0.06,
+     "end": 0.281
+    },
+    {
+     "text": "hech",
+     "start": 0.562,
+     "end": 0.783
+    },
+    {
+     "text": "bo‘lmasa",
+     "start": 0.843,
+     "end": 1.264
+    },
+    {
+     "text": "Writing",
+     "start": 2.067,
+     "end": 2.448
+    },
+    {
+     "text": "Task",
+     "start": 2.508,
+     "end": 2.809
+    },
+    {
+     "text": "2",
+     "start": 2.889,
+     "end": 3.03
+    },
+    {
+     "text": "ni",
+     "start": 3.11,
+     "end": 3.17
+    },
+    {
+     "text": "yozib",
+     "start": 3.211,
+     "end": 3.491
+    },
+    {
+     "text": "bering...”",
+     "start": 3.532,
+     "end": 3.792
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "file": "ep06/vo/q02.wav",
+   "duration": 2.548,
+   "placeholder": false,
+   "alignScore": 0.647,
+   "words": [
+    {
+     "text": "“Yo‘q,",
+     "start": 0.08,
+     "end": 0.381
+    },
+    {
+     "text": "yo‘q!",
+     "start": 0.481,
+     "end": 0.843
+    },
+    {
+     "text": "Writing'ni",
+     "start": 1.304,
+     "end": 1.745
+    },
+    {
+     "text": "o‘zing",
+     "start": 1.846,
+     "end": 2.106
+    },
+    {
+     "text": "yoz!”",
+     "start": 2.146,
+     "end": 2.367
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "file": "ep06/vo/l15.wav",
+   "duration": 1.621,
+   "placeholder": false,
+   "alignScore": 0.972,
+   "words": [
+    {
+     "text": "Qorbobo",
+     "start": 0.02,
+     "end": 0.446
+    },
+    {
+     "text": "qochishga",
+     "start": 0.567,
+     "end": 0.973
+    },
+    {
+     "text": "tushdi!",
+     "start": 1.013,
+     "end": 1.277
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "file": "ep06/vo/l16.wav",
+   "duration": 2.364,
+   "placeholder": false,
+   "alignScore": 0.785,
+   "words": [
+    {
+     "text": "Chunki",
+     "start": 0.0,
+     "end": 0.283
+    },
+    {
+     "text": "IELTS",
+     "start": 0.647,
+     "end": 0.929
+    },
+    {
+     "text": "ballini",
+     "start": 0.97,
+     "end": 1.253
+    },
+    {
+     "text": "sovg‘a",
+     "start": 1.313,
+     "end": 1.576
+    },
+    {
+     "text": "qilib",
+     "start": 1.616,
+     "end": 1.798
+    },
+    {
+     "text": "bo‘lmaydi.",
+     "start": 1.859,
+     "end": 2.263
+    }
+   ]
+  },
+  {
+   "id": "l17",
+   "file": "ep06/vo/l17.wav",
+   "duration": 1.793,
+   "placeholder": false,
+   "alignScore": 0.988,
+   "words": [
+    {
+     "text": "Uni",
+     "start": 0.04,
+     "end": 0.222
+    },
+    {
+     "text": "mehnat",
+     "start": 0.524,
+     "end": 0.906
+    },
+    {
+     "text": "bilan",
+     "start": 0.947,
+     "end": 1.128
+    },
+    {
+     "text": "olish",
+     "start": 1.188,
+     "end": 1.39
+    },
+    {
+     "text": "kerak!",
+     "start": 1.41,
+     "end": 1.652
+    }
+   ]
+  },
+  {
+   "id": "l18",
+   "file": "ep06/vo/l18.wav",
+   "duration": 3.714,
+   "placeholder": false,
+   "alignScore": 0.812,
+   "words": [
+    {
+     "text": "Sen",
+     "start": 0.08,
+     "end": 0.241
+    },
+    {
+     "text": "Qorbobodan",
+     "start": 0.301,
+     "end": 0.803
+    },
+    {
+     "text": "nima",
+     "start": 0.843,
+     "end": 1.004
+    },
+    {
+     "text": "so‘rarding:",
+     "start": 1.044,
+     "end": 1.465
+    },
+    {
+     "text": "telefonmi",
+     "start": 1.746,
+     "end": 2.248
+    },
+    {
+     "text": "yoki",
+     "start": 2.389,
+     "end": 2.63
+    },
+    {
+     "text": "IELTS",
+     "start": 2.891,
+     "end": 3.152
+    },
+    {
+     "text": "8.0?",
+     "start": 3.192,
+     "end": 3.593
+    }
+   ]
+  }
+ ]
+}

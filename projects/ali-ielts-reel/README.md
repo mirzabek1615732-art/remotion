@@ -79,6 +79,10 @@ Scene beats are not hard-coded seconds. Each scene receives `scene.beats` (the l
 
 ## Making the next episode
 
+Episodes 3 onward live in `src/episodes/epNN/` and are voiced with ElevenLabs. Follow the workflow in
+[`SERIES.md`](SERIES.md) (`scripts/elevenlabs_lines.py` → `scripts/episode_voice.py`). The steps below describe
+Episode 1's original Edge TTS pipeline, kept so that episode can still be rebuilt; don't use Edge TTS for new episodes.
+
 1. Copy this folder (or branch it) and edit `src/episode/script.json`:
    - `lines[]`: `id`, `scene`, `text` (caption), `spoken` (TTS spelling), `highlight` (yellow words), `gapAfter` (seconds of pause after the line).
    - `scenes[]`: scene order and `pre` (lead-in seconds before the first line).

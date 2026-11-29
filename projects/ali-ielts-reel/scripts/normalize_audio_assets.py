@@ -53,7 +53,7 @@ def main() -> None:
         y = y / max(1.0, np.abs(y).max() / 0.89)  # never clip
         write(OUT / f.name, y)
         print(f"sfx   {f.stem:16s} gain {20*np.log10(gain):+6.1f} dB")
-    for name in ("music_main", "music_tension"):
+    for name in ("music_main", "music_tension", "music_newyear"):
         src = ROOT / f"public/audio/{name}.wav"
         x = read(src)
         write(OUT / f"{name}.wav", x)

@@ -1,0 +1,11 @@
+[
+ {"name": "sleigh_bells", "kind": "sfx", "seconds": 2.5, "prompt": "Bright festive sleigh bells jingle shaken briefly, light and cheerful, no music"},
+ {"name": "magic_sparkle", "kind": "sfx", "seconds": 2.0, "prompt": "Magical glittering sparkle shimmer, soft chimes rising, fairy dust twinkle"},
+ {"name": "window_thump", "kind": "sfx", "seconds": 1.5, "prompt": "Heavy soft thump of someone bumping into a wooden window frame from outside, snow falling off, muffled cartoon bonk"},
+ {"name": "box_open", "kind": "sfx", "seconds": 2.0, "prompt": "Cardboard gift box lid popping open followed by a warm magical whoosh of light"},
+ {"name": "cartoon_run", "kind": "sfx", "seconds": 2.0, "prompt": "Cartoon character running away very fast, quick scurrying footsteps on a wooden floor fading into the distance"},
+ {"name": "pencil_scribble", "kind": "sfx", "seconds": 2.0, "prompt": "Pencil writing quickly on paper, scribbling letters, close up"},
+ {"name": "gulp", "kind": "sfx", "seconds": 1.0, "prompt": "Single cartoon nervous gulp swallow sound"},
+ {"name": "fireworks_far", "kind": "sfx", "seconds": 3.0, "prompt": "Distant New Year fireworks popping and crackling in the night sky, soft and far away"},
+ {"name": "music_newyear", "kind": "music", "seconds": 66, "prompt": "Playful festive New Year cartoon underscore for a comedy short. Instrumental only. Light pizzicato strings, glockenspiel and celesta melody, soft sleigh bells, warm upright bass, gentle brushed drums, 118 BPM, bright major key, cheeky and warm, steady energy without big drops, clean ending on a sustained final chord in the last two seconds"}
+]

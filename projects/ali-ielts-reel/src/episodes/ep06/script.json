@@ -1,0 +1,81 @@
+{
+ "episode": "ep06",
+ "title": "YANGI YIL MAXSUS SONI: ALI QORBOBODAN IELTS 8.0 SO‘RADI!",
+ "voices": {
+  "narrator": {
+   "engine": "elevenlabs",
+   "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+   "name": "Ali narrator (Javohir clone)",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.9,
+    "style": 0.35,
+    "speed": 1.1
+   },
+   "tempo": 1.12
+  },
+  "ali": {
+   "engine": "elevenlabs",
+   "voice_id": "nXdUXfIGcAbTyJ2kC04t",
+   "name": "Abror - Casual (ElevenLabs library, Uzbek, young male)",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.85,
+    "style": 0.55,
+    "speed": 1.0
+   },
+   "tempo": 1.06
+  },
+  "qorbobo": {
+   "engine": "elevenlabs",
+   "voice_id": "9TwIsobDB8LwfbmaVTlt",
+   "name": "Farruh - Confident (ElevenLabs library, Uzbek, low warm timbre)",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.85,
+    "style": 0.5,
+    "speed": 0.95
+   }
+  }
+ },
+ "voice": {
+  "engine": "elevenlabs",
+  "model": "eleven_v4",
+  "note": "Episode 6 on: ElevenLabs is the only TTS. No VoiceLab, no Edge TTS."
+ },
+ "fps": 30,
+ "scenes": [
+  {"id": "hook", "pre": 0.15},
+  {"id": "wish", "pre": 0.1},
+  {"id": "letter", "pre": 0.1},
+  {"id": "arrive", "pre": 1.9},
+  {"id": "gift", "pre": 0.1},
+  {"id": "punch", "pre": 0.15},
+  {"id": "escape", "pre": 0.1},
+  {"id": "ending", "pre": 0.2}
+ ],
+ "lines": [
+  {"id": "l01", "scene": "hook", "voice": "narrator", "text": "MANA BU ALI!", "align": "mana bu ali", "highlight": ["ALI!"], "gapAfter": 0.1},
+  {"id": "l02", "scene": "hook", "voice": "narrator", "text": "Yangi yil yaqinlashdi!", "align": "yangi yil yaqinlashdi", "highlight": ["yil"], "gapAfter": 0.25},
+  {"id": "l03", "scene": "wish", "voice": "narrator", "text": "Kimdir telefon, kimdir pul, kimdir yangi kiyim so‘rayapti.", "align": "kimdir telefon kimdir pul kimdir yangi kiyim so'rayapti", "highlight": ["telefon,", "pul,", "kiyim"], "gapAfter": 0.2},
+  {"id": "l04", "scene": "wish", "voice": "narrator", "text": "Lekin Ali-chi?", "align": "lekin ali chi", "tts": "Lekin... Ali-chi?", "highlight": ["Ali-chi?"], "gapAfter": 0.3},
+  {"id": "l05", "scene": "letter", "voice": "narrator", "text": "Ali Qorbobodan faqat bitta narsa so‘radi...", "align": "ali qorbobodan faqat bitta narsa so'radi", "highlight": ["bitta"], "gapAfter": 0.15},
+  {"id": "a01", "scene": "letter", "voice": "ali", "text": "IELTS 8.0!", "align": "ayelts sakkiz", "tts": "IELTS... sakkiz!", "highlight": ["IELTS", "8.0!"], "gapAfter": 0.3, "emphasis": "IELTS 8.0!"},
+  {"id": "a02", "scene": "letter", "voice": "ali", "text": "“Qorbobo, menga bu yil IELTS 8.0 olib keling. Iloji bo‘lsa, Speaking ham balandroq bo‘lsin!”", "align": "qorbobo menga bu yil ayelts sakkiz olib keling iloji bo'lsa spiking ham balandroq bo'lsin", "tts": "Qorbobo, menga bu yil IELTS sakkiz olib keling. Iloji bo‘lsa, Speaking ham balandroq bo‘lsin!", "highlight": ["8.0", "Speaking"], "gapAfter": 0.55},
+  {"id": "l08", "scene": "arrive", "voice": "narrator", "text": "QORBOBO KELDI!", "align": "qorbobo keldi", "tts": "Qorbobo keldi!", "highlight": ["QORBOBO", "KELDI!"], "gapAfter": 1.3},
+  {"id": "l09", "scene": "gift", "voice": "narrator", "text": "Ali sovg‘a qutisini hayajon bilan ochdi.", "align": "ali sovg'a qutisini hayajon bilan ochdi", "highlight": ["hayajon"], "gapAfter": 0.4},
+  {"id": "l10", "scene": "gift", "voice": "narrator", "text": "Lekin ichida sertifikat yo‘q edi!", "align": "lekin ichida sertifikat yo'q edi", "highlight": ["yo‘q"], "gapAfter": 0.35},
+  {"id": "l11", "scene": "gift", "voice": "narrator", "text": "Grammar kitobi...", "align": "grammar kitobi", "highlight": ["Grammar"], "gapAfter": 0.3},
+  {"id": "l12", "scene": "gift", "voice": "narrator", "text": "Reading mashqlari...", "align": "riding mashqlari", "highlight": ["Reading"], "gapAfter": 0.3},
+  {"id": "l13", "scene": "gift", "voice": "narrator", "text": "Listening uchun quloqchin...", "align": "listening uchun quloqchin", "highlight": ["Listening"], "gapAfter": 0.4},
+  {"id": "l14", "scene": "gift", "voice": "narrator", "text": "Va bitta yozuv: “Har kuni shug‘ullan!”", "align": "va bitta yozuv har kuni shug'ullan", "tts": "Va bitta yozuv: Har kuni shug‘ullan!", "highlight": ["“Har", "kuni", "shug‘ullan!”"], "gapAfter": 0.5},
+  {"id": "a03", "scene": "punch", "voice": "ali", "text": "“Qorbobo, IELTS 8.0 qani?!”", "align": "qorbobo ayelts sakkiz qani", "tts": "Qorbobo, IELTS sakkiz qani?!", "highlight": ["8.0", "qani?!”"], "gapAfter": 0.4},
+  {"id": "q01", "scene": "punch", "voice": "qorbobo", "text": "“Bolam, men Qorboboman, IELTS examiner emasman!”", "align": "bolam men qorboboman ayelts egzaminer emasman", "tts": "Bolam, men Qorboboman... IELTS examiner emasman!", "highlight": ["examiner", "emasman!”"], "gapAfter": 0.9, "emphasis": "MEN IELTS EXAMINER EMASMAN!"},
+  {"id": "a04", "scene": "escape", "voice": "ali", "text": "“Unda hech bo‘lmasa Writing Task 2 ni yozib bering...”", "align": "unda hech bo'lmasa rayting task tu ni yozib bering", "tts": "Unda hech bo‘lmasa... Writing Task two ni yozib bering...", "highlight": ["Writing", "Task", "2"], "gapAfter": 0.35},
+  {"id": "q02", "scene": "escape", "voice": "qorbobo", "text": "“Yo‘q, yo‘q! Writing'ni o‘zing yoz!”", "align": "yo'q yo'q raytingni o'zing yoz", "tts": "Yo‘q, yo‘q! Writing'ni o‘zing yoz!", "highlight": ["o‘zing", "yoz!”"], "gapAfter": 0.1},
+  {"id": "l15", "scene": "escape", "voice": "narrator", "text": "Qorbobo qochishga tushdi!", "align": "qorbobo qochishga tushdi", "highlight": ["qochishga"], "gapAfter": 0.5},
+  {"id": "l16", "scene": "ending", "voice": "narrator", "text": "Chunki IELTS ballini sovg‘a qilib bo‘lmaydi.", "align": "chunki ayelts ballini sovg'a qilib bo'lmaydi", "tts": "Chunki IELTS balini sovg‘a qilib bo‘lmaydi.", "highlight": ["sovg‘a", "bo‘lmaydi."], "gapAfter": 0.2},
+  {"id": "l17", "scene": "ending", "voice": "narrator", "text": "Uni mehnat bilan olish kerak!", "align": "uni mehnat bilan olish kerak", "highlight": ["mehnat"], "gapAfter": 0.35},
+  {"id": "l18", "scene": "ending", "voice": "narrator", "text": "Sen Qorbobodan nima so‘rarding: telefonmi yoki IELTS 8.0?", "align": "sen qorbobodan nima so'rarding telefonmi yoki ayelts sakkiz", "tts": "Sen Qorbobodan nima so‘rarding: telefonmi yoki IELTS sakkiz?", "highlight": ["telefonmi", "IELTS", "8.0?"], "gapAfter": 1.9}
+ ]
+}

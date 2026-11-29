@@ -14,6 +14,9 @@ import {EP03_DURATION, Ep03AliReading} from './episodes/ep03/composition';
 import {EP04_DURATION, Ep04AliListening} from './episodes/ep04/composition';
 import {EP05_DURATION, Ep05AliWriting} from './episodes/ep05/composition';
 import {Ep05Thumbnail} from './episodes/ep05/thumbnail/Ep05Thumbnail';
+import {Ep06Sheet} from './episodes/ep06/dev/Ep06Sheet';
+import {EP06_DURATION, Ep06AliNewYear} from './episodes/ep06/composition';
+import {Ep06Thumbnail} from './episodes/ep06/thumbnail/Ep06Thumbnail';
 import {Ep04Thumbnail} from './episodes/ep04/thumbnail/Ep04Thumbnail';
 import {Ep03Thumbnail} from './episodes/ep03/thumbnail/Ep03Thumbnail';
 import {introDuration, TeacherIntroReel, type IntroProps} from './brand/TeacherIntroReel';
@@ -64,6 +67,8 @@ export const RemotionRoot: React.FC = () => (
     <Still id="Thumbnail" component={Thumbnail} width={VIDEO.width} height={VIDEO.height} />
     <Composition id="Ep04AliListening" component={Ep04AliListening} durationInFrames={EP04_DURATION} fps={30} width={1080} height={1920} defaultProps={{stem: 'all' as const}} />
     <Composition id="Ep05AliWriting" component={Ep05AliWriting} durationInFrames={EP05_DURATION} fps={30} width={1080} height={1920} defaultProps={{stem: 'all' as const}} />
+    <Composition id="Ep06AliNewYear" component={Ep06AliNewYear} durationInFrames={EP06_DURATION} fps={30} width={1080} height={1920} defaultProps={{stem: 'all' as const}} />
+    <Still id="Ep06Thumbnail" component={Ep06Thumbnail} width={1080} height={1920} />
     <Still id="Ep05Thumbnail" component={Ep05Thumbnail} width={1080} height={1920} />
     <Still id="Ep04Thumbnail" component={Ep04Thumbnail} width={1080} height={1920} />
     <Still id="Ep03Thumbnail" component={Ep03Thumbnail} width={1080} height={1920} />
@@ -105,6 +110,7 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{variant: 'magazine' as const, portrait: 'private/teacher_cutout.png', schoolFrame: 'private/cover_school.png', cert: 'private/certs/mine_ielts.jpg', certFocus: [540, 960] as [number, number], name: 'TEACHER NAME', headline: 'HEADLINE', score: '0.0', facts: ['FACT']}}
     />
     <Composition id="Ep03AliReading" component={Ep03AliReading} durationInFrames={EP03_DURATION} fps={30} width={1080} height={1920} defaultProps={{stem: 'all' as const}} />
+    <Still id="Ep06Sheet" component={Ep06Sheet} width={1080} height={1920} defaultProps={{page: 0}} />
     <Still id="CharacterSheet" component={CharacterSheet} width={VIDEO.width} height={VIDEO.height} />
   </>
 );

@@ -1,0 +1,157 @@
+{
+ "l01": {
+  "hash": "3251d5a8b92aecb9",
+  "text": "MANA BU ALI!",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l02": {
+  "hash": "dbbe3e1b5ff51699",
+  "text": "Yangi yil yaqinlashdi!",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l03": {
+  "hash": "ec59d989858339cd",
+  "text": "Kimdir telefon, kimdir pul, kimdir yangi kiyim so‘rayapti.",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l04": {
+  "hash": "6a539f89d8535bf6",
+  "text": "Lekin... Ali-chi?",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l05": {
+  "hash": "be0ad163cc5995d7",
+  "text": "Ali Qorbobodan faqat bitta narsa so‘radi...",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "a01": {
+  "hash": "68bdbc37aa0c7caa",
+  "text": "IELTS... sakkiz!",
+  "voice": "ali",
+  "voice_id": "nXdUXfIGcAbTyJ2kC04t",
+  "model": "eleven_v4",
+  "note": "take chosen by Scribe transcript in context"
+ },
+ "a02": {
+  "hash": "ba1415c0d777e0ef",
+  "text": "Qorbobo, menga bu yil IELTS sakkiz olib keling. Iloji bo‘lsa, Speaking ham balandroq bo‘lsin!",
+  "voice": "ali",
+  "voice_id": "nXdUXfIGcAbTyJ2kC04t",
+  "model": "eleven_v4"
+ },
+ "l08": {
+  "hash": "cffa2c61ccc85afe",
+  "text": "Qorbobo keldi!",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l09": {
+  "hash": "1a1b4edc3658d45e",
+  "text": "Ali sovg‘a qutisini hayajon bilan ochdi.",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l10": {
+  "hash": "a6890437b1e01381",
+  "text": "Lekin ichida sertifikat yo‘q edi!",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l11": {
+  "hash": "b6ca8daf3f0d8b5b",
+  "text": "Grammar kitobi...",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l12": {
+  "hash": "385893a530232279",
+  "text": "Reading mashqlari...",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l13": {
+  "hash": "ee4bf7fa0039c0b3",
+  "text": "Listening uchun quloqchin...",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l14": {
+  "hash": "4bac470e277ea76a",
+  "text": "Va bitta yozuv: Har kuni shug‘ullan!",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "a03": {
+  "hash": "5d47f051ffae11d8",
+  "text": "Qorbobo, IELTS sakkiz qani?!",
+  "voice": "ali",
+  "voice_id": "nXdUXfIGcAbTyJ2kC04t",
+  "model": "eleven_v4"
+ },
+ "q01": {
+  "hash": "c0e270dc50a0a042",
+  "text": "Bolam, men Qorboboman... IELTS examiner emasman!",
+  "voice": "qorbobo",
+  "voice_id": "9TwIsobDB8LwfbmaVTlt",
+  "model": "eleven_v4"
+ },
+ "a04": {
+  "hash": "accc4f5fb9df9c21",
+  "text": "Unda hech bo‘lmasa... Writing Task two ni yozib bering...",
+  "voice": "ali",
+  "voice_id": "nXdUXfIGcAbTyJ2kC04t",
+  "model": "eleven_v4"
+ },
+ "q02": {
+  "hash": "f3f0b1e26c03412e",
+  "text": "Yo‘q, yo‘q! Writing'ni o‘zing yoz!",
+  "voice": "qorbobo",
+  "voice_id": "9TwIsobDB8LwfbmaVTlt",
+  "model": "eleven_v4"
+ },
+ "l15": {
+  "hash": "b0102e261e77e8b8",
+  "text": "Qorbobo qochishga tushdi!",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l16": {
+  "hash": "c2c03ddf7048c734",
+  "text": "Chunki IELTS balini sovg‘a qilib bo‘lmaydi.",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l17": {
+  "hash": "55f51541d95d8a21",
+  "text": "Uni mehnat bilan olish kerak!",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l18": {
+  "hash": "ad098c053d29f55f",
+  "text": "Sen Qorbobodan nima so‘rarding: telefonmi yoki IELTS sakkiz?",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ }
+}

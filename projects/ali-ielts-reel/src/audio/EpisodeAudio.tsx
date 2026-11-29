@@ -94,14 +94,18 @@ export const Narration: React.FC<{clips: NarrationClip[]}> = ({clips}) => {
   );
 };
 
-/** Music bed with automatic ducking under narration. */
-export const MusicBed: React.FC<{src: string; from?: number; durationInFrames: number; fadeIn?: number; fadeOut?: number; extraDb?: number}> = ({
+/**
+ * Music bed with automatic ducking under narration.
+ * `trimBefore` (frames) starts playback that far into the file, e.g. so a track's own ending lands on the last frame.
+ */
+export const MusicBed: React.FC<{src: string; from?: number; durationInFrames: number; fadeIn?: number; fadeOut?: number; extraDb?: number; trimBefore?: number}> = ({
   src,
   from = 0,
   durationInFrames,
   fadeIn = 10,
   fadeOut = 20,
   extraDb = 0,
+  trimBefore,
 }) => {
   const {spans, offset, stem} = useContext(AudioCtx);
   if (stem !== 'all' && stem !== 'music' && stem !== 'fx') return null;
@@ -109,6 +113,7 @@ export const MusicBed: React.FC<{src: string; from?: number; durationInFrames: n
     <Sequence from={from} durationInFrames={durationInFrames} layout="none" name={`music:${src}`}>
       <Html5Audio
         src={staticFile(src)}
+        trimBefore={trimBefore}
         volume={(f) => {
           const s = speechEnvelope(spans, offset + from + f);
           const base = MIX.musicInPauseDb + (MIX.musicUnderSpeechDb - MIX.musicInPauseDb) * s;

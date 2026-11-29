@@ -17,7 +17,7 @@ The owner of this repository is an **IELTS instructor and English teacher in Uzb
 ## Files
 - `personal-brand/BRAND_PLAN.md`: the full strategy, profile copy, content pillars, 30-day plan, recording guide.
 - `personal-brand/PROFILE.md`: brand facts (name, city, credentials, prices, links). Fill in the TODOs; don't invent them.
-- `ali-ielts-reel/`: the Remotion animation project ("ALI va IELTS" series: Ep1 posted, Ep2 Speaking made outside the repo, Ep3 Reading rendered — voice for 2 lines pending). Read `ali-ielts-reel/SERIES.md` before any new episode.
+- `ali-ielts-reel/`: the Remotion animation project ("ALI va IELTS" series: Ep1 posted, Ep2 Speaking made outside the repo, Ep3–Ep5 rendered, Ep6 New Year special rendered). Voices are ElevenLabs from Ep6 on. Read `ali-ielts-reel/SERIES.md` before any new episode.
 
 ## Watermark (every video)
 - Use the school's **official logo watermark** (the octopus "BS | BAKHRIDDINOV SCHOOL" block), never a retyped name. Spec: file `ali-ielts-reel/public/brand/logo-watermark.png` (source: `claude-code-video-toolkit/brands/bakhriddinov-school/assets/`), top-right, on 1080×1920 `top:104px; right:44px; width:252px`, opacity 0.85 + soft drop-shadow, no box, every frame, never animated, last layer outside the camera. Titles keep their top edge below y≈210.
