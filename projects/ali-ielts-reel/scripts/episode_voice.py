@@ -42,8 +42,12 @@ def loudness(path: Path) -> float:
     return float(vals[-1].split()[1])
 
 
-def process(raw: Path, dst: Path, tempo: float = 1.0) -> float:
-    """Trim, resample, (optionally) speed up, normalise. Returns seconds trimmed from the start of `raw`."""
+def process(raw: Path, dst: Path, tempo: float = 1.0, pitch: float = 0.0) -> float:
+    """Trim, resample, (optionally) re-pitch and speed up, normalise. Returns seconds trimmed from the start of `raw`.
+
+    pitch: semitones. Formants move with the pitch (rubberband formant=shifted), so +3…+5 makes a voice sound smaller
+    and younger instead of just higher; timing is unchanged, so word alignment still holds.
+    """
     tmp = dst.with_suffix(".tmp.wav")
     # trim leading/trailing silence (keep a short natural tail), resample to 48 kHz
     run([
@@ -53,6 +57,10 @@ def process(raw: Path, dst: Path, tempo: float = 1.0) -> float:
         "-ar", str(SR), "-ac", "1", str(tmp),
     ])
     lead = lead_trim(raw, tmp)
+    if abs(pitch) > 1e-3:
+        shifted = dst.with_suffix(".pitch.wav")
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-af", f"rubberband=pitch={2 ** (pitch / 12):.5f}:pitchq=quality:formant=shifted", "-ar", str(SR), "-ac", "1", str(shifted)])
+        shifted.replace(tmp)
     if abs(tempo - 1.0) > 1e-3:
         # pitch-preserving speed change (WSOLA); keep it within 0.9-1.2x so the voice stays natural
         sped = dst.with_suffix(".tempo.wav")
@@ -143,9 +151,12 @@ def main() -> None:
             dst = out_dir / f"{lid}.wav"
             voice = (script.get("voices") or {}).get(line.get("voice", "narrator"), {})
             tempo = float(line.get("tempo", voice.get("tempo", 1.0)))
+            pitch = float(line.get("pitch", voice.get("pitch", 0.0)))
             if not 0.9 <= tempo <= 1.2:
                 raise SystemExit(f"{lid}: tempo {tempo} outside 0.9-1.2")
-            lead = process(raw, dst, tempo)
+            if not -6 <= pitch <= 6:
+                raise SystemExit(f"{lid}: pitch {pitch} st outside -6..+6 (beyond that it sounds synthetic)")
+            lead = process(raw, dst, tempo, pitch)
             dur = wav_seconds(dst)
             aw = line["align"].split()
             timings = align(dst, aw)
@@ -172,7 +183,7 @@ def main() -> None:
                 print(f"  WARNING {lid}: mapped {j} aligner words, expected {len(aw)}")
             score = sum(t["score"] for t in timings) / len(timings)
             lines.append({"id": lid, "file": f"{ep}/vo/{lid}.wav", "duration": round(dur, 3), "placeholder": False, "alignScore": round(score, 3), "words": words})
-            print(f"{lid:5s} {dur:5.2f}s  align {score:.2f}  {'x%.2f ' % tempo if tempo != 1.0 else ''}{line['text']}")
+            print(f"{lid:5s} {dur:5.2f}s  align {score:.2f}  {'x%.2f ' % tempo if tempo != 1.0 else ''}{'%+gst ' % pitch if pitch else ''}{line['text']}")
         else:
             dur = round(len(line["text"]) * SEC_PER_CHAR + 0.3, 2)
             weights = np.array([max(2, len(t)) for t in display], dtype=float)

@@ -16,14 +16,15 @@
   },
   "ali": {
    "engine": "elevenlabs",
-   "voice_id": "nXdUXfIGcAbTyJ2kC04t",
-   "name": "Abror - Casual (ElevenLabs library, Uzbek, young male)",
+   "voice_id": "xYNr7ASOv9x4zO9QtMy8",
+   "name": "Akmal - Reels & Shorts (ElevenLabs library, Uzbek, young male), raised +4 st with formants for a childish Ali",
    "settings": {
     "stability": 0.4,
     "similarity_boost": 0.85,
     "style": 0.55,
     "speed": 1.0
    },
+   "pitch": 4,
    "tempo": 1.06
   },
   "qorbobo": {
@@ -69,7 +70,7 @@
   {"id": "l12", "scene": "gift", "voice": "narrator", "text": "Reading mashqlari...", "align": "riding mashqlari", "highlight": ["Reading"], "gapAfter": 0.3},
   {"id": "l13", "scene": "gift", "voice": "narrator", "text": "Listening uchun quloqchin...", "align": "listening uchun quloqchin", "highlight": ["Listening"], "gapAfter": 0.4},
   {"id": "l14", "scene": "gift", "voice": "narrator", "text": "Va bitta yozuv: “Har kuni shug‘ullan!”", "align": "va bitta yozuv har kuni shug'ullan", "tts": "Va bitta yozuv: Har kuni shug‘ullan!", "highlight": ["“Har", "kuni", "shug‘ullan!”"], "gapAfter": 0.5},
-  {"id": "a03", "scene": "punch", "voice": "ali", "text": "“Qorbobo, IELTS 8.0 qani?!”", "align": "qorbobo ayelts sakkiz qani", "tts": "Qorbobo, IELTS sakkiz qani?!", "highlight": ["8.0", "qani?!”"], "gapAfter": 0.4},
+  {"id": "a03", "scene": "punch", "voice": "ali", "text": "“Qorbobo, IELTS 8.0 qani?!”", "align": "qorbobo ayelts sakkiz qani", "tts": "Qorbobo! IELTS sakkiz qani?!", "highlight": ["8.0", "qani?!”"], "gapAfter": 0.4},
   {"id": "q01", "scene": "punch", "voice": "qorbobo", "text": "“Bolam, men Qorboboman, IELTS examiner emasman!”", "align": "bolam men qorboboman ayelts egzaminer emasman", "tts": "Bolam, men Qorboboman... IELTS examiner emasman!", "highlight": ["examiner", "emasman!”"], "gapAfter": 0.9, "emphasis": "MEN IELTS EXAMINER EMASMAN!"},
   {"id": "a04", "scene": "escape", "voice": "ali", "text": "“Unda hech bo‘lmasa Writing Task 2 ni yozib bering...”", "align": "unda hech bo'lmasa rayting task tu ni yozib bering", "tts": "Unda hech bo‘lmasa... Writing Task two ni yozib bering...", "highlight": ["Writing", "Task", "2"], "gapAfter": 0.35},
   {"id": "q02", "scene": "escape", "voice": "qorbobo", "text": "“Yo‘q, yo‘q! Writing'ni o‘zing yoz!”", "align": "yo'q yo'q raytingni o'zing yoz", "tts": "Yo‘q, yo‘q! Writing'ni o‘zing yoz!", "highlight": ["o‘zing", "yoz!”"], "gapAfter": 0.1},

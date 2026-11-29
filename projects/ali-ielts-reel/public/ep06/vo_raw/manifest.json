@@ -35,18 +35,17 @@
   "model": "eleven_v4"
  },
  "a01": {
-  "hash": "68bdbc37aa0c7caa",
+  "hash": "ae986859341e3396",
   "text": "IELTS... sakkiz!",
   "voice": "ali",
-  "voice_id": "nXdUXfIGcAbTyJ2kC04t",
-  "model": "eleven_v4",
-  "note": "take chosen by Scribe transcript in context"
+  "voice_id": "xYNr7ASOv9x4zO9QtMy8",
+  "model": "eleven_v4"
  },
  "a02": {
-  "hash": "ba1415c0d777e0ef",
+  "hash": "95fccdde94cd2eb6",
   "text": "Qorbobo, menga bu yil IELTS sakkiz olib keling. Iloji bo‘lsa, Speaking ham balandroq bo‘lsin!",
   "voice": "ali",
-  "voice_id": "nXdUXfIGcAbTyJ2kC04t",
+  "voice_id": "xYNr7ASOv9x4zO9QtMy8",
   "model": "eleven_v4"
  },
  "l08": {
@@ -99,11 +98,12 @@
   "model": "eleven_v4"
  },
  "a03": {
-  "hash": "5d47f051ffae11d8",
-  "text": "Qorbobo, IELTS sakkiz qani?!",
+  "hash": "1957193b6675439c",
+  "text": "Qorbobo! IELTS sakkiz qani?!",
   "voice": "ali",
-  "voice_id": "nXdUXfIGcAbTyJ2kC04t",
-  "model": "eleven_v4"
+  "voice_id": "xYNr7ASOv9x4zO9QtMy8",
+  "model": "eleven_v4",
+  "note": "take chosen by Scribe transcript, alone and in context"
  },
  "q01": {
   "hash": "c0e270dc50a0a042",
@@ -113,10 +113,10 @@
   "model": "eleven_v4"
  },
  "a04": {
-  "hash": "accc4f5fb9df9c21",
+  "hash": "ea179ca5a28a154d",
   "text": "Unda hech bo‘lmasa... Writing Task two ni yozib bering...",
   "voice": "ali",
-  "voice_id": "nXdUXfIGcAbTyJ2kC04t",
+  "voice_id": "xYNr7ASOv9x4zO9QtMy8",
   "model": "eleven_v4"
  },
  "q02": {

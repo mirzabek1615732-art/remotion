@@ -1,6 +1,6 @@
 # Episode 6: New Year special, "Ali Qorbobodan IELTS 8.0 so‘radi!"
 
-1080×1920 · 30 fps · 63.4 s · composition `Ep06AliNewYear`, thumbnail still `Ep06Thumbnail`, dev model sheet `Ep06Sheet`.
+1080×1920 · 30 fps · 63.1 s · composition `Ep06AliNewYear`, thumbnail still `Ep06Thumbnail`, dev model sheet `Ep06Sheet`.
 
 ## Status: finished
 - `output/ep06_ali_newyear.mp4` (H.264 CRF 18, AAC 320k 48 kHz) and `output/ep06_thumbnail.png`.
@@ -28,15 +28,23 @@ Script changes from the brief, to land near 60 s: dropped "Ali xat yozdi:" (Ali 
 | role | lines | voice | tempo |
 |---|---|---|---|
 | narrator | l01–l18 | "Ali narrator (Javohir clone)" `N3JyoAxu35CZFiDzoIoZ` | 1.12 |
-| ali | a01–a04 | "Abror" (library, Uzbek, young) `nXdUXfIGcAbTyJ2kC04t` | 1.06 |
+| ali | a01–a04 | "Akmal - Reels & Shorts" (library, Uzbek, young) `xYNr7ASOv9x4zO9QtMy8`, **+4 semitones with formants** for a childish Ali | 1.06 |
 | qorbobo | q01, q02 | "Farruh - Confident" (library, Uzbek, low and warm) `9TwIsobDB8LwfbmaVTlt` | 1.0 |
 
-- The account counter rose by 1 721 credits for the whole episode (15 005 → 16 726 of 40 000): first full voice pass
-  873 characters, narrator re-voiced after the cuts 497, voice and pronunciation tests, sound effects and music.
+- The account counter rose by 1 985 credits for the whole episode (15 005 → 16 990 of 40 000): first full voice
+  pass 873 characters, narrator re-voiced after the cuts 497, Ali re-voiced in the childish voice 194, voice and
+  pronunciation tests, sound effects and music.
+- Ali's voice: the first render used "Abror" as in Episode 5; it was changed to a more childish voice. No Uzbek child
+  voice exists in the account or library (the youngest are young adult men), so the youngest-sounding, most melodic
+  candidate (Akmal, pitch spread 5.2 st) is raised +4 semitones with its formants: median pitch ~157 Hz (Abror) → ~240 Hz,
+  the range of a 10–12-year-old. All four of Ali's lines transcribe correctly in context after the shift.
+  Alternatives compared: Abror +3/+4.5/+6, Akmal +3/+4.5/+6, and the library voices Azizbek, Samariddin, Sodiqjon,
+  Adizzbek, Dilzoda (female).
   Raw clips, ElevenLabs alignment JSON and the cache manifest are in `public/ep06/vo_raw/`.
 - Pronunciation was checked line by line with ElevenLabs Scribe transcripts, short lines inside their neighbours.
   "Lekin Ali-chi?" and "IELTS sakkiz!" first came out as "lekin ali ji" and "ayl sakkiz"; the kept takes say
-  "Lekin... Ali-chi?" and "IELTS... sakkiz!". `Writing'ni` is heard as "rayting(ni)", which is how it is said in Uzbek.
+  "Lekin... Ali-chi?" and "IELTS... sakkiz!". In the childish voice a03 is "Qorbobo! IELTS sakkiz qani?!" (the comma
+  version ran together as "sakkiztani"). `Writing'ni` is heard as "rayting(ni)", which is how it is said in Uzbek.
 - Word timings: MMS forced aligner on the processed clips, cross-checked against ElevenLabs' own character
   timestamps: largest word-start gap 0.14 s on any line.
 - The narrator clone ignores ElevenLabs `speed` (1.1 changed almost nothing), so pace comes from `tempo` (pitch-preserving).
@@ -49,18 +57,17 @@ Script changes from the brief, to land near 60 s: dropped "Ali xat yozdi:" (Ali 
 - Music plan: bed 1 until Ali's "qani?!"; silence under the punchline; a short bed under Ali's request that the
   record scratch cuts; the chase bed then runs to the track's own ending on the last frame (`MusicBed trimBefore`).
 - Mix, measured from stems (`--props '{"stem":"voice"|"fx"|"music"|"all"}'` + `scripts/measure_mix.py`):
-  speech −17.6 LUFS; music median 25.6 dB under speech; effects median 25.8 dB under speech, minimum 15.2 dB
+  speech −17.5 LUFS; music median 25.7 dB under speech; effects median 26.1 dB under speech, minimum 15.2 dB
   (the box opening under "…ochdi."). In the silent comedy beats (window thump, box, freeze) the loudest effect
   moments reach about −26 LUFS momentary against a −18.6 LUFS speech median, so they are heard but never above the voice.
-  The one low music reading (4.8 dB) is the silent pause inside "IELTS… sakkiz!", where the bed is ducked.
-- Master (`scripts/master_episode.py`, linear two-pass loudnorm): −16.0 LUFS integrated, −2.9 dBTP true peak,
-  LRA 4.2, no clipping. Checked by numbers only; not listened to.
+  The one low music reading (7.6 dB) is the silent pause inside "IELTS… sakkiz!", where the bed is ducked.
+- Master (`scripts/master_episode.py`, linear two-pass loudnorm): −16.0 LUFS integrated, −3.0 dBTP true peak,
+  LRA 4.6, no clipping. Checked by numbers only; not listened to.
 
 ## Checks done
 - Every scene and ±8 frames around every cut and shot change rendered and inspected (no ghosting, no blank frames,
   transitions cover the cuts); full-video contact sheets before and after fixes.
-- `claude-code-video-toolkit/tools/qc.py --render`: no black gaps, still stretches or frozen motion; audio present.
-  Its only warning is −16 LUFS being under YouTube's −14 target; Instagram was the target here.
+- `claude-code-video-toolkit/tools/qc.py --render`: PASS, no black gaps, still stretches or frozen motion; audio present.
 - ffmpeg blackdetect / freezedetect: nothing found. `tsc --noEmit` clean.
 
 ## Rebuild

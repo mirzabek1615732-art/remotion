@@ -158,98 +158,98 @@
   {
    "id": "a01",
    "file": "ep06/vo/a01.wav",
-   "duration": 1.681,
+   "duration": 1.91,
    "placeholder": false,
-   "alignScore": 0.689,
+   "alignScore": 0.294,
    "words": [
     {
      "text": "IELTS",
-     "start": 0.101,
-     "end": 0.527
+     "start": 0.08,
+     "end": 0.503
     },
     {
      "text": "8.0!",
-     "start": 1.033,
-     "end": 1.56
+     "start": 1.206,
+     "end": 1.729
     }
    ]
   },
   {
    "id": "a02",
    "file": "ep06/vo/a02.wav",
-   "duration": 5.592,
+   "duration": 5.394,
    "placeholder": false,
-   "alignScore": 0.905,
+   "alignScore": 0.869,
    "words": [
     {
      "text": "“Qorbobo,",
      "start": 0.02,
-     "end": 0.421
+     "end": 0.401
     },
     {
      "text": "menga",
-     "start": 0.802,
-     "end": 1.082
+     "start": 0.742,
+     "end": 0.982
     },
     {
      "text": "bu",
-     "start": 1.142,
-     "end": 1.203
+     "start": 1.023,
+     "end": 1.103
     },
     {
      "text": "yil",
-     "start": 1.263,
-     "end": 1.403
+     "start": 1.143,
+     "end": 1.323
     },
     {
      "text": "IELTS",
-     "start": 1.624,
-     "end": 1.884
+     "start": 1.564,
+     "end": 1.825
     },
     {
      "text": "8.0",
-     "start": 1.984,
-     "end": 2.325
+     "start": 1.885,
+     "end": 2.206
     },
     {
      "text": "olib",
-     "start": 2.385,
-     "end": 2.546
+     "start": 2.286,
+     "end": 2.426
     },
     {
      "text": "keling.",
-     "start": 2.586,
-     "end": 2.826
+     "start": 2.426,
+     "end": 2.687
     },
     {
      "text": "Iloji",
-     "start": 3.207,
-     "end": 3.488
+     "start": 3.088,
+     "end": 3.348
     },
     {
      "text": "bo‘lsa,",
-     "start": 3.528,
-     "end": 3.808
+     "start": 3.369,
+     "end": 3.669
     },
     {
      "text": "Speaking",
-     "start": 4.069,
-     "end": 4.47
+     "start": 3.95,
+     "end": 4.331
     },
     {
      "text": "ham",
-     "start": 4.51,
-     "end": 4.65
+     "start": 4.351,
+     "end": 4.491
     },
     {
      "text": "balandroq",
-     "start": 4.69,
-     "end": 5.151
+     "start": 4.531,
+     "end": 4.953
     },
     {
      "text": "bo‘lsin!”",
-     "start": 5.191,
-     "end": 5.532
+     "start": 4.993,
+     "end": 5.293
     }
    ]
   },
@@ -449,29 +449,29 @@
   {
    "id": "a03",
    "file": "ep06/vo/a03.wav",
-   "duration": 2.126,
+   "duration": 2.243,
    "placeholder": false,
-   "alignScore": 0.874,
+   "alignScore": 0.681,
    "words": [
     {
      "text": "“Qorbobo,",
-     "start": 0.02,
-     "end": 0.461
+     "start": 0.04,
+     "end": 0.505
     },
     {
      "text": "IELTS",
-     "start": 0.942,
-     "end": 1.243
+     "start": 1.03,
+     "end": 1.354
     },
     {
      "text": "8.0",
-     "start": 1.303,
-     "end": 1.684
+     "start": 1.394,
+     "end": 1.758
     },
     {
      "text": "qani?!”",
-     "start": 1.745,
-     "end": 1.965
+     "start": 1.839,
+     "end": 2.081
     }
    ]
   },
@@ -517,54 +517,54 @@
   {
    "id": "a04",
    "file": "ep06/vo/a04.wav",
-   "duration": 3.873,
+   "duration": 3.421,
    "placeholder": false,
-   "alignScore": 0.877,
+   "alignScore": 0.883,
    "words": [
     {
      "text": "“Unda",
      "start": 0.06,
-     "end": 0.281
+     "end": 0.282
     },
     {
      "text": "hech",
-     "start": 0.562,
-     "end": 0.783
+     "start": 0.483,
+     "end": 0.704
     },
     {
      "text": "bo‘lmasa",
-     "start": 0.843,
-     "end": 1.264
+     "start": 0.745,
+     "end": 1.147
     },
     {
      "text": "Writing",
-     "start": 2.067,
-     "end": 2.448
+     "start": 1.751,
+     "end": 2.093
     },
     {
      "text": "Task",
-     "start": 2.508,
-     "end": 2.809
+     "start": 2.133,
+     "end": 2.455
     },
     {
      "text": "2",
-     "start": 2.889,
-     "end": 3.03
+     "start": 2.515,
+     "end": 2.656
     },
     {
      "text": "ni",
-     "start": 3.11,
-     "end": 3.17
+     "start": 2.757,
+     "end": 2.817
     },
     {
      "text": "yozib",
-     "start": 3.211,
-     "end": 3.491
+     "start": 2.837,
+     "end": 3.099
     },
     {
      "text": "bering...”",
-     "start": 3.532,
-     "end": 3.792
+     "start": 3.119,
+     "end": 3.381
     }
    ]
   },
