@@ -4,3 +4,4 @@ out/
 *.log
 IELTS_Animation_Project.zip
 public/private/
+__pycache__/
