@@ -1,6 +1,6 @@
 # "ALI va IELTS" — animated series bible
 
-Read this before making a new episode. Brand rules in `../CLAUDE.md` still apply (animations are a secondary format, ~1–2 a month; never promise a band score).
+Read this before making a new episode. Brand rules in `../CLAUDE.md` still apply (never promise a band score). Cadence from 1 Dec 2026: an Ali episode every 2 days, the teacher's own videos in between.
 
 ## Episodes
 | # | Title (Uzbek) | Skill | Status | Files |
@@ -11,8 +11,19 @@ Read this before making a new episode. Brand rules in `../CLAUDE.md` still apply
 | 4 | "Ali va IELTS Listening: thirteenmi yoki thirty?!" | Listening (thirTEEN/THIRty stress; corrections — keep listening) | Rendered, fully narrated with the ElevenLabs Javohir clone; English lines via Piper en_GB | `src/episodes/ep04/`, `output/ep04_*` |
 | 5 | "Ali va IELTS Writing: professor bo‘lib ketgan Ali!" | Writing (clarity over showy words; use vocabulary accurately) | Rendered (64.5 s); voices ElevenLabs (Javohir clone narrator, Abror = Ali, Mirjalol = teacher) | `src/episodes/ep05/` |
 | 6 | New Year special: "Ali Qorbobodan IELTS 8.0 so‘radi!" | Motivation (no shortcut to a band score; practise every day) | Rendered (63.1 s); all voices ElevenLabs (Javohir clone narrator, Akmal +4 st = childish Ali, Farruh = Qorbobo); ElevenLabs SFX + music | `src/episodes/ep06/`, `output/ep06_*` |
+| 7 | "Ali va IELTS Listening: spelling tuzog‘i" | Listening (spelling must be correct: names letter by letter, "double T" = TT, G/J and E/I; callback to Ep4's 13/30) | Rendered (67.8 s); ElevenLabs (Javohir clone, Akmal +4 st = Ali, Mirjalol = Ustoz); English examples Piper; first episode with the follow hooks below | `src/episodes/ep07/`, `output/ep07_*` |
 
-Next ideas: Listening 2 ("Ali va spelling tuzog‘i"), Writing Task 2 ("Ali 250 so‘zga yetolmadi"), Vocabulary ("Ali va 'very good' kasalligi").
+Next: Ep8 Writing Task 2 (promised on screen in Ep7: "Ali essay'ni 190 so‘zda tugatdi. Examiner nima deydi?"), Ep11 the mock test (promised by the running tag). Other ideas: Vocabulary ("Ali va 'very good' kasalligi").
+
+## Follow hooks (every episode from Ep7 on)
+Views-to-follows has been weak, so every episode ends with reasons to follow, all in `src/components/SeriesCards.tsx`:
+1. **`<MockTestTag />`**, a small running tag top-left on every frame ("MOCK TEST: 11-QISMDA"), level with the school
+   watermark, never animated. Render it just before `<SchoolWatermark />`. Change the text when Ep11 airs.
+2. **`<OpenLoopCard />`**: the named cliffhanger of the next episode ("KEYINGI QISM · 8-QISM"), voiced by the narrator.
+   Keep the promise: the next episode must open on it.
+3. **`<AliXatosiCard n mistake wrong right fix episode />`**: the last card, made to be screenshotted and collected:
+   "ALI XATOSI #N", the mistake in two or three words, one ✗/✓ example (SVG marks, no emoji), the fix, "SAQLAB QO‘Y".
+   Numbered #7–#10 across Ep7–Ep10.
 
 ## Recurring cast
 - **Ustoz** (the writing teacher), `src/components/TeacherCharacter.tsx`: grey hair, glasses, moustache, brown jacket, calm and serious. Voice: ElevenLabs "Mirjalol - Calm, Confident".
@@ -36,6 +47,8 @@ Next ideas: Listening 2 ("Ali va spelling tuzog‘i"), Writing Task 2 ("Ali 250 
 
 ## Look
 - **Watermark on every episode (required) = the OFFICIAL school logo** (`public/brand/logo-watermark.png`, copied from the school brand rules in `claude-code-video-toolkit/brands/bakhriddinov-school`): `<SchoolWatermark />` from `src/components/Watermark.tsx`, rendered as the very last layer, outside the camera. Top-right, `top:104 right:44 width:252` on 1080×1920, opacity 0.85 + drop-shadow, no box, every frame, never animated. Keep titles' top edge below y≈210 so they clear it. Never redraw/retype it. (Ep3 shipped with an older text pill; Ep1/Ep2 predate the rule. From Ep4 on, always the logo.)
+- Mistake and fix sounds come from the brand pack (`claude-code-video-toolkit/brands/mirzabek/sfx/`): always
+  `wrong_buzzer` for a mistake and `correct` for the fix (copied into `public/audio/sfx/` from Ep7 on).
 - Theme colours from `src/theme.ts` (navy #111827, blue #2563EB, yellow #FACC15, orange #FB923C, green #22C55E), Montserrat 900.
 - Big kinetic headlines at the top (y≈150–400); captions in the 1290 band, or 1460 where Ali's face sits there (see `LOW_CAPTION_SCENES` in ep03 `composition.tsx`). Keep the right edge clear of Instagram's buttons.
 - No emoji in renders (headless Chrome has no emoji font) — use SVG icons.

@@ -5,7 +5,7 @@ The owner of this repository is an **IELTS instructor and English teacher in Uzb
 ## Priorities (in this order)
 1. **The teacher's face and voice.** Most content is real video of the teacher. Being recognised as a person is the goal.
 2. **Converting viewers into students.** Followers → Telegram/DM → free mock test or trial lesson → paid online or offline course.
-3. **Animations (the "Ali" series in `ali-ielts-reel/`) are a secondary format.** Post them occasionally (about 1–2 a month) as a recurring series. They were a test, not the brand.
+3. **Animations (the "Ali" series in `ali-ielts-reel/`): a new Ali episode every 2 days, with the teacher's own videos posted in between** (plan from 1 Dec 2026; it replaces the earlier "1–2 a month"). Every episode carries the follow hooks in `ali-ielts-reel/SERIES.md`: the running "MOCK TEST: 11-QISMDA" tag, a named next-episode cliffhanger and the "ALI XATOSI #N" end card.
 
 ## How Claude should help
 - Edit the teacher's raw talking-head clips into reels: hook in the first 1–2 s with text on frame 0, burned-in animated captions, punch-in zooms, light SFX, a branded end card with one call to action. Animated inserts (Ali cameos, score cards, charts) support the teacher on screen; they never replace them.
@@ -17,7 +17,7 @@ The owner of this repository is an **IELTS instructor and English teacher in Uzb
 ## Files
 - `personal-brand/BRAND_PLAN.md`: the full strategy, profile copy, content pillars, 30-day plan, recording guide.
 - `personal-brand/PROFILE.md`: brand facts (name, city, credentials, prices, links). Fill in the TODOs; don't invent them.
-- `ali-ielts-reel/`: the Remotion animation project ("ALI va IELTS" series: Ep1 posted, Ep2 Speaking made outside the repo, Ep3–Ep5 rendered, Ep6 New Year special rendered). Voices are ElevenLabs from Ep6 on. Read `ali-ielts-reel/SERIES.md` before any new episode.
+- `ali-ielts-reel/`: the Remotion animation project ("ALI va IELTS" series: Ep1 posted, Ep2 Speaking made outside the repo, Ep3–Ep7 rendered). Voices are ElevenLabs from Ep6 on. Read `ali-ielts-reel/SERIES.md` before any new episode.
 
 ## Watermark (every video)
 - Use the school's **official logo watermark** (the octopus "BS | BAKHRIDDINOV SCHOOL" block), never a retyped name. Spec: file `ali-ielts-reel/public/brand/logo-watermark.png` (source: `claude-code-video-toolkit/brands/bakhriddinov-school/assets/`), top-right, on 1080×1920 `top:104px; right:44px; width:252px`, opacity 0.85 + soft drop-shadow, no box, every frame, never animated, last layer outside the camera. Titles keep their top edge below y≈210.

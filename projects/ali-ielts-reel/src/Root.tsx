@@ -17,6 +17,8 @@ import {Ep05Thumbnail} from './episodes/ep05/thumbnail/Ep05Thumbnail';
 import {Ep06Sheet} from './episodes/ep06/dev/Ep06Sheet';
 import {EP06_DURATION, Ep06AliNewYear} from './episodes/ep06/composition';
 import {Ep06Thumbnail} from './episodes/ep06/thumbnail/Ep06Thumbnail';
+import {EP07_DURATION, Ep07AliListening2} from './episodes/ep07/composition';
+import {Ep07Thumbnail} from './episodes/ep07/thumbnail/Ep07Thumbnail';
 import {Ep04Thumbnail} from './episodes/ep04/thumbnail/Ep04Thumbnail';
 import {Ep03Thumbnail} from './episodes/ep03/thumbnail/Ep03Thumbnail';
 import {introDuration, TeacherIntroReel, type IntroProps} from './brand/TeacherIntroReel';
@@ -68,6 +70,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Ep04AliListening" component={Ep04AliListening} durationInFrames={EP04_DURATION} fps={30} width={1080} height={1920} defaultProps={{stem: 'all' as const}} />
     <Composition id="Ep05AliWriting" component={Ep05AliWriting} durationInFrames={EP05_DURATION} fps={30} width={1080} height={1920} defaultProps={{stem: 'all' as const}} />
     <Composition id="Ep06AliNewYear" component={Ep06AliNewYear} durationInFrames={EP06_DURATION} fps={30} width={1080} height={1920} defaultProps={{stem: 'all' as const}} />
+    <Composition id="Ep07AliListening2" component={Ep07AliListening2} durationInFrames={EP07_DURATION} fps={30} width={1080} height={1920} defaultProps={{stem: 'all' as const}} />
+    <Still id="Ep07Thumbnail" component={Ep07Thumbnail} width={1080} height={1920} />
     <Still id="Ep06Thumbnail" component={Ep06Thumbnail} width={1080} height={1920} />
     <Still id="Ep05Thumbnail" component={Ep05Thumbnail} width={1080} height={1920} />
     <Still id="Ep04Thumbnail" component={Ep04Thumbnail} width={1080} height={1920} />

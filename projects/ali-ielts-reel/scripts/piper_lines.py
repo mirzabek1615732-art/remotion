@@ -2,6 +2,7 @@
 """English example lines with the free local Piper voice (en_GB-alan-medium).
 
 usage: python3 scripts/piper_lines.py ep05 [--force]
+A line may set "lengthScale" (default 1.12; higher = slower). Ep7 spells "Pettigrew" at 1.3 so the G is not heard as D.
 Voices every line whose voice is "en" in script.json's "voices" map (engine piper) -> public/<ep>/vo_raw/<id>.wav.
 The model is downloaded once to ~/.cache/piper (rhasspy/piper-voices on Hugging Face).
 """
@@ -37,7 +38,7 @@ def main() -> None:
         if dst.exists() and not force:
             print(l["id"], "cached"); continue
         text = l.get("tts") or l["text"]
-        subprocess.run([sys.executable, "-m", "piper", "-m", str(m), "-f", str(dst), "--length-scale", "1.12"], input=text, text=True, check=True, capture_output=True)
+        subprocess.run([sys.executable, "-m", "piper", "-m", str(m), "-f", str(dst), "--length-scale", str(l.get("lengthScale", 1.12))], input=text, text=True, check=True, capture_output=True)
         print(l["id"], "ok", text)
 
 

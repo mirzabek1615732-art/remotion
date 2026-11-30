@@ -1,0 +1,824 @@
+{
+ "lines": [
+  {
+   "id": "l01",
+   "file": "ep07/vo/l01.wav",
+   "duration": 1.181,
+   "placeholder": false,
+   "alignScore": 0.912,
+   "words": [
+    {
+     "text": "MANA",
+     "start": 0.102,
+     "end": 0.326
+    },
+    {
+     "text": "BU",
+     "start": 0.631,
+     "end": 0.713
+    },
+    {
+     "text": "ALI!",
+     "start": 0.835,
+     "end": 1.018
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "file": "ep07/vo/l02.wav",
+   "duration": 2.694,
+   "placeholder": false,
+   "alignScore": 0.855,
+   "words": [
+    {
+     "text": "Bugun",
+     "start": 0.06,
+     "end": 0.342
+    },
+    {
+     "text": "Ali",
+     "start": 0.523,
+     "end": 0.663
+    },
+    {
+     "text": "Listening'da",
+     "start": 0.724,
+     "end": 1.146
+    },
+    {
+     "text": "hamma",
+     "start": 1.266,
+     "end": 1.568
+    },
+    {
+     "text": "ismni",
+     "start": 1.628,
+     "end": 1.89
+    },
+    {
+     "text": "to‘g‘ri",
+     "start": 1.95,
+     "end": 2.211
+    },
+    {
+     "text": "eshitdi!",
+     "start": 2.272,
+     "end": 2.573
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "file": "ep07/vo/l03.wav",
+   "duration": 2.285,
+   "placeholder": false,
+   "alignScore": 0.871,
+   "words": [
+    {
+     "text": "Lekin",
+     "start": 0.061,
+     "end": 0.344
+    },
+    {
+     "text": "ball",
+     "start": 0.566,
+     "end": 0.789
+    },
+    {
+     "text": "baribir",
+     "start": 0.829,
+     "end": 1.132
+    },
+    {
+     "text": "ketdi.",
+     "start": 1.173,
+     "end": 1.476
+    },
+    {
+     "text": "Nega?",
+     "start": 1.921,
+     "end": 2.163
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "file": "ep07/vo/l04.wav",
+   "duration": 2.61,
+   "placeholder": false,
+   "alignScore": 0.816,
+   "words": [
+    {
+     "text": "Ro‘yxatga",
+     "start": 0.06,
+     "end": 0.462
+    },
+    {
+     "text": "olish",
+     "start": 0.582,
+     "end": 0.783
+    },
+    {
+     "text": "formasi.",
+     "start": 0.823,
+     "end": 1.205
+    },
+    {
+     "text": "Familiya",
+     "start": 1.687,
+     "end": 2.028
+    },
+    {
+     "text": "aytilyapti.",
+     "start": 2.068,
+     "end": 2.49
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "file": "ep07/vo/e01.wav",
+   "duration": 5.815,
+   "placeholder": false,
+   "alignScore": 0.557,
+   "words": [
+    {
+     "text": "My",
+     "start": 0.04,
+     "end": 0.18
+    },
+    {
+     "text": "surname",
+     "start": 0.321,
+     "end": 0.802
+    },
+    {
+     "text": "is",
+     "start": 0.842,
+     "end": 0.963
+    },
+    {
+     "text": "Whitfield.",
+     "start": 1.023,
+     "end": 1.664
+    },
+    {
+     "text": "W,",
+     "start": 2.045,
+     "end": 2.466
+    },
+    {
+     "text": "H,",
+     "start": 2.847,
+     "end": 3.068
+    },
+    {
+     "text": "I,",
+     "start": 3.068,
+     "end": 3.489
+    },
+    {
+     "text": "T,",
+     "start": 3.629,
+     "end": 3.77
+    },
+    {
+     "text": "F,",
+     "start": 4.071,
+     "end": 4.231
+    },
+    {
+     "text": "I,",
+     "start": 4.251,
+     "end": 4.672
+    },
+    {
+     "text": "E,",
+     "start": 4.672,
+     "end": 4.692
+    },
+    {
+     "text": "L,",
+     "start": 4.913,
+     "end": 5.334
+    },
+    {
+     "text": "D.",
+     "start": 5.494,
+     "end": 5.595
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "file": "ep07/vo/a01.wav",
+   "duration": 1.479,
+   "placeholder": false,
+   "alignScore": 0.541,
+   "words": [
+    {
+     "text": "“Oson!",
+     "start": 0.081,
+     "end": 0.547
+    },
+    {
+     "text": "Vitfild!”",
+     "start": 0.932,
+     "end": 1.419
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "file": "ep07/vo/e02.wav",
+   "duration": 6.916,
+   "placeholder": false,
+   "alignScore": 0.43,
+   "words": [
+    {
+     "text": "And",
+     "start": 0.08,
+     "end": 0.241
+    },
+    {
+     "text": "the",
+     "start": 0.301,
+     "end": 0.381
+    },
+    {
+     "text": "street",
+     "start": 0.461,
+     "end": 0.802
+    },
+    {
+     "text": "is",
+     "start": 1.022,
+     "end": 1.143
+    },
+    {
+     "text": "Pettigrew.",
+     "start": 1.243,
+     "end": 1.884
+    },
+    {
+     "text": "P,",
+     "start": 2.345,
+     "end": 2.466
+    },
+    {
+     "text": "E,",
+     "start": 2.867,
+     "end": 2.887
+    },
+    {
+     "text": "double",
+     "start": 3.267,
+     "end": 3.608
+    },
+    {
+     "text": "T,",
+     "start": 3.729,
+     "end": 3.889
+    },
+    {
+     "text": "I,",
+     "start": 4.35,
+     "end": 4.51
+    },
+    {
+     "text": "G,",
+     "start": 4.51,
+     "end": 4.851
+    },
+    {
+     "text": "R,",
+     "start": 5.412,
+     "end": 5.573
+    },
+    {
+     "text": "E,",
+     "start": 5.813,
+     "end": 5.833
+    },
+    {
+     "text": "W.",
+     "start": 6.194,
+     "end": 6.695
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "file": "ep07/vo/a02.wav",
+   "duration": 2.828,
+   "placeholder": false,
+   "alignScore": 0.73,
+   "words": [
+    {
+     "text": "“Double",
+     "start": 0.08,
+     "end": 0.381
+    },
+    {
+     "text": "nima?!",
+     "start": 0.481,
+     "end": 0.722
+    },
+    {
+     "text": "Bitta",
+     "start": 1.284,
+     "end": 1.564
+    },
+    {
+     "text": "T-mi,",
+     "start": 1.625,
+     "end": 1.885
+    },
+    {
+     "text": "ikkita-mi?!”",
+     "start": 2.166,
+     "end": 2.607
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "file": "ep07/vo/l05.wav",
+   "duration": 2.028,
+   "placeholder": false,
+   "alignScore": 0.834,
+   "words": [
+    {
+     "text": "Ali",
+     "start": 0.06,
+     "end": 0.201
+    },
+    {
+     "text": "so‘zni",
+     "start": 0.281,
+     "end": 0.562
+    },
+    {
+     "text": "emas,",
+     "start": 0.622,
+     "end": 0.944
+    },
+    {
+     "text": "ovozni",
+     "start": 1.245,
+     "end": 1.626
+    },
+    {
+     "text": "yozdi!",
+     "start": 1.646,
+     "end": 1.927
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "file": "ep07/vo/l06.wav",
+   "duration": 1.456,
+   "placeholder": false,
+   "alignScore": 0.841,
+   "words": [
+    {
+     "text": "Ikkita",
+     "start": 0.061,
+     "end": 0.344
+    },
+    {
+     "text": "javob",
+     "start": 0.384,
+     "end": 0.667
+    },
+    {
+     "text": "xato!",
+     "start": 1.031,
+     "end": 1.294
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "file": "ep07/vo/l07.wav",
+   "duration": 2.119,
+   "placeholder": false,
+   "alignScore": 0.874,
+   "words": [
+    {
+     "text": "Imlo",
+     "start": 0.04,
+     "end": 0.262
+    },
+    {
+     "text": "xato",
+     "start": 0.343,
+     "end": 0.545
+    },
+    {
+     "text": "bo‘lsa,",
+     "start": 0.626,
+     "end": 0.908
+    },
+    {
+     "text": "javob",
+     "start": 1.171,
+     "end": 1.413
+    },
+    {
+     "text": "hisoblanmaydi.",
+     "start": 1.433,
+     "end": 2.019
+    }
+   ]
+  },
+  {
+   "id": "t01",
+   "file": "ep07/vo/t01.wav",
+   "duration": 2.717,
+   "placeholder": false,
+   "alignScore": 0.876,
+   "words": [
+    {
+     "text": "“Ali,",
+     "start": 0.06,
+     "end": 0.242
+    },
+    {
+     "text": "ism",
+     "start": 0.564,
+     "end": 0.805
+    },
+    {
+     "text": "aytilsa,",
+     "start": 0.906,
+     "end": 1.328
+    },
+    {
+     "text": "harf-harf",
+     "start": 1.63,
+     "end": 2.274
+    },
+    {
+     "text": "yoz.”",
+     "start": 2.355,
+     "end": 2.576
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "file": "ep07/vo/t02.wav",
+   "duration": 5.411,
+   "placeholder": false,
+   "alignScore": 0.86,
+   "words": [
+    {
+     "text": "“Bir:",
+     "start": 0.08,
+     "end": 0.261
+    },
+    {
+     "text": "tovushni",
+     "start": 0.621,
+     "end": 0.982
+    },
+    {
+     "text": "emas,",
+     "start": 1.042,
+     "end": 1.343
+    },
+    {
+     "text": "harflarni",
+     "start": 1.563,
+     "end": 2.064
+    },
+    {
+     "text": "tingla.",
+     "start": 2.104,
+     "end": 2.365
+    },
+    {
+     "text": "Ikki:",
+     "start": 2.766,
+     "end": 3.046
+    },
+    {
+     "text": "double",
+     "start": 3.487,
+     "end": 3.768
+    },
+    {
+     "text": "T",
+     "start": 3.908,
+     "end": 4.069
+    },
+    {
+     "text": "degani",
+     "start": 4.209,
+     "end": 4.55
+    },
+    {
+     "text": "ikkita",
+     "start": 4.81,
+     "end": 5.091
+    },
+    {
+     "text": "T.”",
+     "start": 5.171,
+     "end": 5.291
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "file": "ep07/vo/t03.wav",
+   "duration": 2.429,
+   "placeholder": false,
+   "alignScore": 0.891,
+   "words": [
+    {
+     "text": "“Uch:",
+     "start": 0.06,
+     "end": 0.241
+    },
+    {
+     "text": "taxmin",
+     "start": 0.622,
+     "end": 1.004
+    },
+    {
+     "text": "qilma.",
+     "start": 1.084,
+     "end": 1.345
+    },
+    {
+     "text": "Qayta",
+     "start": 1.827,
+     "end": 2.048
+    },
+    {
+     "text": "tingla.”",
+     "start": 2.088,
+     "end": 2.329
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "file": "ep07/vo/t04.wav",
+   "duration": 4.317,
+   "placeholder": false,
+   "alignScore": 0.705,
+   "words": [
+    {
+     "text": "“G",
+     "start": 0.08,
+     "end": 0.241
+    },
+    {
+     "text": "bilan",
+     "start": 0.341,
+     "end": 0.582
+    },
+    {
+     "text": "J,",
+     "start": 0.663,
+     "end": 0.944
+    },
+    {
+     "text": "E",
+     "start": 1.506,
+     "end": 1.526
+    },
+    {
+     "text": "bilan",
+     "start": 1.566,
+     "end": 1.807
+    },
+    {
+     "text": "I",
+     "start": 2.008,
+     "end": 2.149
+    },
+    {
+     "text": "ovozi",
+     "start": 2.53,
+     "end": 2.852
+    },
+    {
+     "text": "o‘xshash.",
+     "start": 2.912,
+     "end": 3.354
+    },
+    {
+     "text": "Ehtiyot",
+     "start": 3.635,
+     "end": 3.996
+    },
+    {
+     "text": "bo‘l!”",
+     "start": 4.056,
+     "end": 4.217
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "file": "ep07/vo/l08.wav",
+   "duration": 2.786,
+   "placeholder": false,
+   "alignScore": 0.851,
+   "words": [
+    {
+     "text": "Ali",
+     "start": 0.04,
+     "end": 0.22
+    },
+    {
+     "text": "mashq",
+     "start": 0.301,
+     "end": 0.561
+    },
+    {
+     "text": "qildi:",
+     "start": 0.601,
+     "end": 0.802
+    },
+    {
+     "text": "har",
+     "start": 1.323,
+     "end": 1.523
+    },
+    {
+     "text": "harfni",
+     "start": 1.564,
+     "end": 1.884
+    },
+    {
+     "text": "alohida",
+     "start": 2.005,
+     "end": 2.385
+    },
+    {
+     "text": "yozdi.",
+     "start": 2.425,
+     "end": 2.706
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "file": "ep07/vo/a03.wav",
+   "duration": 2.445,
+   "placeholder": false,
+   "alignScore": 0.595,
+   "words": [
+    {
+     "text": "“Whitfield!",
+     "start": 0.06,
+     "end": 0.641
+    },
+    {
+     "text": "Pettigrew!",
+     "start": 0.922,
+     "end": 1.403
+    },
+    {
+     "text": "To‘g‘ri!”",
+     "start": 1.864,
+     "end": 2.225
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "file": "ep07/vo/l09.wav",
+   "duration": 1.836,
+   "placeholder": false,
+   "alignScore": 0.838,
+   "words": [
+    {
+     "text": "Beshta",
+     "start": 0.101,
+     "end": 0.404
+    },
+    {
+     "text": "ismdan",
+     "start": 0.464,
+     "end": 0.827
+    },
+    {
+     "text": "beshtasi",
+     "start": 0.948,
+     "end": 1.352
+    },
+    {
+     "text": "to‘g‘ri!",
+     "start": 1.372,
+     "end": 1.634
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "file": "ep07/vo/l10.wav",
+   "duration": 2.71,
+   "placeholder": false,
+   "alignScore": 0.913,
+   "words": [
+    {
+     "text": "Sizga",
+     "start": 0.06,
+     "end": 0.301
+    },
+    {
+     "text": "nima",
+     "start": 0.341,
+     "end": 0.462
+    },
+    {
+     "text": "qiyinroq:",
+     "start": 0.502,
+     "end": 0.863
+    },
+    {
+     "text": "HARFLAR",
+     "start": 1.264,
+     "end": 1.686
+    },
+    {
+     "text": "yoki",
+     "start": 1.907,
+     "end": 2.127
+    },
+    {
+     "text": "RAQAMLAR?",
+     "start": 2.228,
+     "end": 2.629
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "file": "ep07/vo/l11.wav",
+   "duration": 4.611,
+   "placeholder": false,
+   "alignScore": 0.811,
+   "words": [
+    {
+     "text": "Keyingi",
+     "start": 0.04,
+     "end": 0.361
+    },
+    {
+     "text": "qism:",
+     "start": 0.401,
+     "end": 0.621
+    },
+    {
+     "text": "Ali",
+     "start": 1.143,
+     "end": 1.303
+    },
+    {
+     "text": "essay'ni",
+     "start": 1.423,
+     "end": 1.744
+    },
+    {
+     "text": "190",
+     "start": 1.904,
+     "end": 2.486
+    },
+    {
+     "text": "so‘zda",
+     "start": 2.526,
+     "end": 2.726
+    },
+    {
+     "text": "tugatdi.",
+     "start": 2.766,
+     "end": 3.087
+    },
+    {
+     "text": "Examiner",
+     "start": 3.568,
+     "end": 4.009
+    },
+    {
+     "text": "nima",
+     "start": 4.109,
+     "end": 4.25
+    },
+    {
+     "text": "deydi?",
+     "start": 4.29,
+     "end": 4.51
+    }
+   ]
+  }
+ ]
+}

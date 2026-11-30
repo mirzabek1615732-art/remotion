@@ -1,0 +1,129 @@
+{
+ "l01": {
+  "hash": "3251d5a8b92aecb9",
+  "text": "MANA BU ALI!",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l02": {
+  "hash": "b02431d86b1ffc48",
+  "text": "Bugun Ali Listening'da hamma ismni to‘g‘ri eshitdi!",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l03": {
+  "hash": "345a23e59a4df97d",
+  "text": "Lekin ball baribir ketdi. Nega?",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l04": {
+  "hash": "53154a185f8f89d8",
+  "text": "Ro‘yxatga olish formasi. Familiya aytilyapti.",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "a01": {
+  "hash": "db7ee7b4cab3b12c",
+  "text": "Oson! Vitfild!",
+  "voice": "ali",
+  "voice_id": "xYNr7ASOv9x4zO9QtMy8",
+  "model": "eleven_v4"
+ },
+ "a02": {
+  "hash": "3d3a73d9d87a7265",
+  "text": "Double nima?! Bitta T-mi, ikkita-mi?!",
+  "voice": "ali",
+  "voice_id": "xYNr7ASOv9x4zO9QtMy8",
+  "model": "eleven_v4"
+ },
+ "l05": {
+  "hash": "3572fbffaae7414c",
+  "text": "Ali so‘zni emas, ovozni yozdi!",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l06": {
+  "hash": "c78b9108938059f7",
+  "text": "Ikkita javob xato!",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l07": {
+  "hash": "129d23297bff2b8f",
+  "text": "Imlo xato bo‘lsa, javob hisoblanmaydi.",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "t01": {
+  "hash": "e14a9c473cac1bdd",
+  "text": "Ali, ism aytilsa, harf-harf yoz.",
+  "voice": "teacher",
+  "voice_id": "cfWx14ZbaEUT4BjIA5tH",
+  "model": "eleven_v4"
+ },
+ "t02": {
+  "hash": "264cff9d311dc61d",
+  "text": "Bir: tovushni emas, harflarni tingla. Ikki: double T degani, ikkita T.",
+  "voice": "teacher",
+  "voice_id": "cfWx14ZbaEUT4BjIA5tH",
+  "model": "eleven_v4"
+ },
+ "t03": {
+  "hash": "c07391decee62ddd",
+  "text": "Uch: taxmin qilma. Qayta tingla.",
+  "voice": "teacher",
+  "voice_id": "cfWx14ZbaEUT4BjIA5tH",
+  "model": "eleven_v4"
+ },
+ "t04": {
+  "hash": "02e09f844b11a16a",
+  "text": "Ji bilan Jey, I bilan Ay, ovozi o‘xshash. Ehtiyot bo‘l!",
+  "voice": "teacher",
+  "voice_id": "cfWx14ZbaEUT4BjIA5tH",
+  "model": "eleven_v4",
+  "note": "English letter names, checked with Scribe (eng)"
+ },
+ "l08": {
+  "hash": "64087b637c694e6d",
+  "text": "Ali mashq qildi: har harfni alohida yozdi.",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "a03": {
+  "hash": "71bb3356704dd60c",
+  "text": "Whitfield! Pettigrew! To‘g‘ri!",
+  "voice": "ali",
+  "voice_id": "xYNr7ASOv9x4zO9QtMy8",
+  "model": "eleven_v4"
+ },
+ "l09": {
+  "hash": "a51cdcfccd61b2d4",
+  "text": "Beshta ismdan beshtasi to‘g‘ri!",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l10": {
+  "hash": "7a914406d5b7a226",
+  "text": "Sizga nima qiyinroq: harflar yoki raqamlar?",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ },
+ "l11": {
+  "hash": "b39bfe08b5492876",
+  "text": "Keyingi qism: Ali essay'ni bir yuz to‘qson so‘zda tugatdi. Examiner nima deydi?",
+  "voice": "narrator",
+  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+  "model": "eleven_v4"
+ }
+}

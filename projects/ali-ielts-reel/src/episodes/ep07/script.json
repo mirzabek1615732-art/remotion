@@ -1,0 +1,85 @@
+{
+ "episode": "ep07",
+ "title": "ALI VA IELTS LISTENING: SPELLING TUZOG‘I",
+ "voices": {
+  "narrator": {
+   "engine": "elevenlabs",
+   "voice_id": "N3JyoAxu35CZFiDzoIoZ",
+   "name": "Ali narrator (Javohir clone)",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.9,
+    "style": 0.35,
+    "speed": 1.1
+   },
+   "tempo": 1.18
+  },
+  "ali": {
+   "engine": "elevenlabs",
+   "voice_id": "xYNr7ASOv9x4zO9QtMy8",
+   "name": "Akmal - Reels & Shorts (ElevenLabs library, Uzbek, young male), raised +4 st with formants for a childish Ali",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.85,
+    "style": 0.55,
+    "speed": 1.0
+   },
+   "pitch": 4,
+   "tempo": 1.1
+  },
+  "teacher": {
+   "engine": "elevenlabs",
+   "voice_id": "cfWx14ZbaEUT4BjIA5tH",
+   "name": "Mirjalol - Calm, Confident (ElevenLabs library, Uzbek)",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.9,
+    "style": 0.3,
+    "speed": 1.0
+   },
+   "tempo": 1.12
+  },
+  "en": {
+   "engine": "piper",
+   "model": "en_GB-alan-medium"
+  }
+ },
+ "voice": {
+  "engine": "elevenlabs",
+  "model": "eleven_v4",
+  "note": "ElevenLabs only; English example lines with Piper en_GB-alan-medium"
+ },
+ "fps": 30,
+ "scenes": [
+  {"id": "hook", "pre": 0.1},
+  {"id": "form", "pre": 0.15},
+  {"id": "trap", "pre": 0.15},
+  {"id": "cost", "pre": 0.15},
+  {"id": "reveal", "pre": 0.25},
+  {"id": "nuance", "pre": 0.15},
+  {"id": "improve", "pre": 0.15},
+  {"id": "ending", "pre": 0.15}
+ ],
+ "lines": [
+  {"id": "l01", "scene": "hook", "voice": "narrator", "text": "MANA BU ALI!", "align": "mana bu ali", "highlight": ["ALI!"], "gapAfter": 0.1},
+  {"id": "l02", "scene": "hook", "voice": "narrator", "text": "Bugun Ali Listening'da hamma ismni to‘g‘ri eshitdi!", "align": "bugun ali listeningda hamma ismni to'g'ri eshitdi", "highlight": ["to‘g‘ri"], "gapAfter": 0.1},
+  {"id": "l03", "scene": "hook", "voice": "narrator", "text": "Lekin ball baribir ketdi. Nega?", "align": "lekin ball baribir ketdi nega", "highlight": ["ketdi.", "Nega?"], "gapAfter": 0.25},
+  {"id": "l04", "scene": "form", "voice": "narrator", "text": "Ro‘yxatga olish formasi. Familiya aytilyapti.", "align": "ro'yxatga olish formasi familiya aytilyapti", "highlight": ["Familiya"], "gapAfter": 0.15},
+  {"id": "e01", "scene": "form", "voice": "en", "lang": "en", "text": "My surname is Whitfield. W, H, I, T, F, I, E, L, D.", "align": "my surname is whitfield dabalyu eych ay ti ef ay i el di", "highlight": ["Whitfield."], "gapAfter": 0.2, "lengthScale": 1.05},
+  {"id": "a01", "scene": "form", "voice": "ali", "text": "“Oson! Vitfild!”", "tts": "Oson! Vitfild!", "align": "oson vitfild", "highlight": ["Vitfild!”"], "gapAfter": 0.3},
+  {"id": "e02", "scene": "trap", "voice": "en", "lang": "en", "text": "And the street is Pettigrew. P, E, double T, I, G, R, E, W.", "align": "and the street is petigru pi i dabl ti ay dji ar i dabalyu", "highlight": ["Pettigrew.", "double", "T,"], "gapAfter": 0.15, "lengthScale": 1.3},
+  {"id": "a02", "scene": "trap", "voice": "ali", "text": "“Double nima?! Bitta T-mi, ikkita-mi?!”", "tts": "Double nima?! Bitta T-mi, ikkita-mi?!", "align": "dabl nima bitta ti mi ikkita mi", "highlight": ["“Double", "nima?!"], "gapAfter": 0.25},
+  {"id": "l05", "scene": "trap", "voice": "narrator", "text": "Ali so‘zni emas, ovozni yozdi!", "align": "ali so'zni emas ovozni yozdi", "highlight": ["ovozni"], "gapAfter": 0.3},
+  {"id": "l06", "scene": "cost", "voice": "narrator", "text": "Ikkita javob xato!", "align": "ikkita javob xato", "highlight": ["xato!"], "gapAfter": 0.15},
+  {"id": "l07", "scene": "cost", "voice": "narrator", "text": "Imlo xato bo‘lsa, javob hisoblanmaydi.", "align": "imlo xato bo'lsa javob hisoblanmaydi", "highlight": ["Imlo", "hisoblanmaydi."], "gapAfter": 0.35},
+  {"id": "t01", "scene": "reveal", "voice": "teacher", "text": "“Ali, ism aytilsa, harf-harf yoz.”", "tts": "Ali, ism aytilsa, harf-harf yoz.", "align": "ali ism aytilsa harf harf yoz", "highlight": ["harf-harf"], "gapAfter": 0.2},
+  {"id": "t02", "scene": "reveal", "voice": "teacher", "text": "“Bir: tovushni emas, harflarni tingla. Ikki: double T degani — ikkita T.”", "tts": "Bir: tovushni emas, harflarni tingla. Ikki: double T degani, ikkita T.", "align": "bir tovushni emas harflarni tingla ikki dabl ti degani ikkita ti", "highlight": ["harflarni", "double", "T"], "gapAfter": 0.15},
+  {"id": "t03", "scene": "reveal", "voice": "teacher", "text": "“Uch: taxmin qilma. Qayta tingla.”", "tts": "Uch: taxmin qilma. Qayta tingla.", "align": "uch taxmin qilma qayta tingla", "highlight": ["Qayta", "tingla.”"], "gapAfter": 0.3},
+  {"id": "t04", "scene": "nuance", "voice": "teacher", "text": "“G bilan J, E bilan I — ovozi o‘xshash. Ehtiyot bo‘l!”", "tts": "Ji bilan Jey, I bilan Ay, ovozi o‘xshash. Ehtiyot bo‘l!", "note": "tts spells the English letter names (G=jee, J=jay, E=ee, I=eye); plain G/J/E/I came out as Uzbek letter names", "align": "dji bilan djey i bilan ay ovozi o'xshash ehtiyot bo'l", "highlight": ["“G", "J,", "E", "I", "o‘xshash."], "gapAfter": 0.3},
+  {"id": "l08", "scene": "improve", "voice": "narrator", "text": "Ali mashq qildi: har harfni alohida yozdi.", "align": "ali mashq qildi har harfni alohida yozdi", "highlight": ["harfni", "alohida"], "gapAfter": 0.15},
+  {"id": "a03", "scene": "improve", "voice": "ali", "text": "“Whitfield! Pettigrew! To‘g‘ri!”", "tts": "Whitfield! Pettigrew! To‘g‘ri!", "align": "uitfild petigru to'g'ri", "highlight": ["To‘g‘ri!”"], "gapAfter": 0.15},
+  {"id": "l09", "scene": "improve", "voice": "narrator", "text": "Beshta ismdan beshtasi to‘g‘ri!", "align": "beshta ismdan beshtasi to'g'ri", "highlight": ["beshtasi", "to‘g‘ri!"], "gapAfter": 0.3},
+  {"id": "l10", "scene": "ending", "voice": "narrator", "text": "Sizga nima qiyinroq: HARFLAR yoki RAQAMLAR?", "tts": "Sizga nima qiyinroq: harflar yoki raqamlar?", "align": "sizga nima qiyinroq harflar yoki raqamlar", "highlight": ["HARFLAR", "RAQAMLAR?"], "gapAfter": 0.25},
+  {"id": "l11", "scene": "ending", "voice": "narrator", "text": "Keyingi qism: Ali essay'ni 190 so‘zda tugatdi. Examiner nima deydi?", "tts": "Keyingi qism: Ali essay'ni bir yuz to‘qson so‘zda tugatdi. Examiner nima deydi?", "align": "keyingi qism ali esseyni biryuzto'qson so'zda tugatdi egzaminer nima deydi", "highlight": ["190", "Examiner"], "gapAfter": 1.8}
+ ]
+}
