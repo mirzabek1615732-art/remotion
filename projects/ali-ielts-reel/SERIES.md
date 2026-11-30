@@ -11,7 +11,7 @@ Read this before making a new episode. Brand rules in `../CLAUDE.md` still apply
 | 4 | "Ali va IELTS Listening: thirteenmi yoki thirty?!" | Listening (thirTEEN/THIRty stress; corrections — keep listening) | Rendered, fully narrated with the ElevenLabs Javohir clone; English lines via Piper en_GB | `src/episodes/ep04/`, `output/ep04_*` |
 | 5 | "Ali va IELTS Writing: professor bo‘lib ketgan Ali!" | Writing (clarity over showy words; use vocabulary accurately) | Rendered (64.5 s); voices ElevenLabs (Javohir clone narrator, Abror = Ali, Mirjalol = teacher) | `src/episodes/ep05/` |
 | 6 | New Year special: "Ali Qorbobodan IELTS 8.0 so‘radi!" | Motivation (no shortcut to a band score; practise every day) | Rendered (63.1 s); all voices ElevenLabs (Javohir clone narrator, Akmal +4 st = childish Ali, Farruh = Qorbobo); ElevenLabs SFX + music | `src/episodes/ep06/`, `output/ep06_*` |
-| 7 | "Ali va IELTS Listening: spelling tuzog‘i" | Listening (spelling must be correct: names letter by letter, "double T" = TT, G/J and E/I; callback to Ep4's 13/30) | Rendered (67.8 s); ElevenLabs (Javohir clone, Akmal +4 st = Ali, Mirjalol = Ustoz); English examples Piper; first episode with the follow hooks below | `src/episodes/ep07/`, `output/ep07_*` |
+| 7 | "Ali va IELTS Listening: spelling tuzog‘i" | Listening (spelling must be correct: names letter by letter, "double T" = TT, G/J and E/I; callback to Ep4's 13/30) | Rendered (54.7 s); first cold-open test (problem line first, "MANA BU ALI!" after it); ElevenLabs (Javohir clone, Akmal +4 st = Ali, Mirjalol = Ustoz); English examples Piper; first episode with the follow hooks below | `src/episodes/ep07/`, `output/ep07_*` |
 
 Next: Ep8 Writing Task 2 (promised on screen in Ep7: "Ali essay'ni 190 so‘zda tugatdi. Examiner nima deydi?"), Ep11 the mock test (promised by the running tag). Other ideas: Vocabulary ("Ali va 'very good' kasalligi").
 
@@ -36,14 +36,29 @@ Views-to-follows has been weak, so every episode ends with reasons to follow, al
 - Expressions: neutral, excited, lazy, distracted, shocked, disappointed, motivated, confident, sheepish, panic, idea, focused, proud.
 - Ep2 also used sunglasses ("ustasi farang" bravado), an examiner woman, headphones, a microphone — reuse that look if they come back.
 
-## Episode formula (45–55 s, 1080×1920, 30 fps)
-1. **Hook (0–3 s):** text on frame 0 + Ali bursts in ("MANA BU ALI!" / "ALI QAYTDI!"). Badge "N-QISM · SKILL".
+## Episode formula (≤ 55 s, 1080×1920, 30 fps)
+1. **Hook = cold open (TEST from Ep7):** Ali and the hook text are on screen from frame 0 (no establishing shot, no
+   walk-in from off screen), and the first spoken line, within ~0.3 s, is the problem or conflict ("Bugun Ali …
+   hamma ismni to‘g‘ri eshitdi! Lekin ball baribir ketdi. Nega?"). "MANA BU ALI!" comes right after that hook line,
+   not first. Badge "N-QISM · SKILL". Why: Ep6 opened with scene-setting ("Mana bu Ali. Yangi yil yaqinlashdi,
+   kimdir pul…") and about half the viewers left in the first ~5 s. Keep or drop the rule by the retention table
+   below. Old rule (Ep1–Ep6): text on frame 0 + Ali bursts in with "MANA BU ALI!" as the first line.
 2. **Problem:** Ali does the common wrong thing, confidently.
 3. **Escalation / disaster:** time, examiner, chaos; a freeze-frame or "HMM…" beat.
 4. **Reveal:** the fix as 2–3 numbered steps, with an original English example on screen (passage, answer, phrase).
+   Mid-video **"SAQLAB QO‘Y!"** beat: a bookmark stamp on the numbered-steps card once all steps are up (a save cue).
 5. **Trap / nuance:** one honest caveat (e.g. paraphrase), shown visually.
 6. **Improvement:** Ali practises → measurable progress (correct answers, minutes spoken) — never a guaranteed band.
-7. **Ending:** a two-choice question to the viewer ("VAQT yoki NOTANISH SO‘ZLAR?"), comment bubbles, follow-button tap, "ALI BILAN IELTS O‘RGAN!", "Keyingi qism: tez orada!".
+7. **Ending (from Ep7):** the next-episode teaser right after the lesson (`OpenLoopCard`, voiced), then the
+   two-choice question ("HARFLAR yoki RAQAMLAR?"), comment bubbles, follow-button tap, "ALI BILAN IELTS O‘RGAN!",
+   and last the "ALI XATOSI #N" card. (Ep3–Ep6 ended with the question, the follow tap and "Keyingi qism: tez orada!".)
+
+## Retention notes (Instagram Insights, fill in after posting)
+| Episode | Opening | Still watching at 3 s | Average watch time | Length | Notes |
+|---|---|---|---|---|---|
+| Ep6 | scene-setting ("Mana bu Ali. Yangi yil yaqinlashdi…") | TODO | TODO | 63.1 s | about half the viewers gone in the first ~5 s (owner's reading of Insights) |
+| Ep7 | cold open (problem line first) | TODO after posting | TODO after posting | 54.7 s | first test of the cold-open hook rule |
+Compare Ep7 with Ep6 on the same two numbers before keeping the rule for Ep8 onward.
 
 ## Look
 - **Watermark on every episode (required) = the OFFICIAL school logo** (`public/brand/logo-watermark.png`, copied from the school brand rules in `claude-code-video-toolkit/brands/bakhriddinov-school`): `<SchoolWatermark />` from `src/components/Watermark.tsx`, rendered as the very last layer, outside the camera. Top-right, `top:104 right:44 width:252` on 1080×1920, opacity 0.85 + drop-shadow, no box, every frame, never animated. Keep titles' top edge below y≈210 so they clear it. Never redraw/retype it. (Ep3 shipped with an older text pill; Ep1/Ep2 predate the rule. From Ep4 on, always the logo.)

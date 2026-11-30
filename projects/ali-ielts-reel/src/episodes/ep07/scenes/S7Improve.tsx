@@ -13,23 +13,23 @@ import {SpotlightRoom} from '../../ep04/scenes/S2Begins';
 import {BookingForm, F, talkAmount} from './common';
 import {ALI, FORM} from './S2Form';
 
-/** 0:51 — practice: Ali writes each letter separately; "Whitfield! Pettigrew! To‘g‘ri!"; card "5/5 ISM TO‘G‘RI". */
+/** 0:40 — practice: Ali spells each name letter by letter as he says it; "To‘g‘ri!"; card "5/5 ISM TO‘G‘RI". */
 export const S7Improve: React.FC<{scene: TLScene}> = ({scene}) => {
   const f = useCurrentFrame();
   const L = scene.lines;
-  const HARF = wordAt(scene, 'l08', 4);
   const WF = wordAt(scene, 'a03', 0);
   const PG = wordAt(scene, 'a03', 1);
   const TOGRI = wordAt(scene, 'a03', 2);
   const BESH = L.l09.localFrom;
   const end = scene.durationInFrames;
-  const w1 = tween(f, [6, HARF + 8], [0, 1], (t) => t);
-  const w2 = tween(f, [HARF + 8, L.l08.localTo + 4], [0, 1], (t) => t);
+  // he spells letter by letter as he says the names
+  const w1 = tween(f, [0, PG - 4], [0, 1], (t) => t);
+  const w2 = tween(f, [PG - 4, TOGRI - 2], [0, 1], (t) => t);
   const pose = track<Pose>(
     f,
     [
       {at: 0, v: {...POSES.writing, armL: [-14, -100], armR: [-8, -95], lookX: 0, lookY: -0.7, headTilt: 4}},
-      {at: WF - 4, v: {...POSES.fistUp, armL: [20, 40], armR: [150, 25], lookX: 0, lookY: -0.3, headTilt: -4}, dur: 4},
+      {at: TOGRI - 8, v: {...POSES.fistUp, armL: [20, 40], armR: [150, 25], lookX: 0, lookY: -0.3, headTilt: -4}, dur: 4},
       {at: TOGRI - 2, v: {...POSES.thumbsUp, armL: [150, 20], lookX: 0, lookY: 0, headTilt: 6}, dur: 4},
     ],
     mixPose,
@@ -38,14 +38,15 @@ export const S7Improve: React.FC<{scene: TLScene}> = ({scene}) => {
     f,
     [
       {at: 0, v: EXPRESSIONS.focused},
-      {at: WF - 4, v: EXPRESSIONS.confident, dur: 4},
+      {at: WF, v: mixExpression(EXPRESSIONS.focused, EXPRESSIONS.confident, 0.5), dur: 4},
+      {at: TOGRI - 8, v: EXPRESSIONS.confident, dur: 4},
       {at: TOGRI - 2, v: EXPRESSIONS.proud, dur: 4},
       {at: BESH, v: mixExpression(EXPRESSIONS.proud, EXPRESSIONS.ecstatic, 0.5), dur: 6},
     ],
     mixExpression,
   );
   const card = pop(f, BESH - 2, 30, {damping: 11, stiffness: 190});
-  const up = f >= WF - 4 ? -60 : 0;
+  const up = f >= TOGRI - 8 ? -60 : 0;
   return (
     <AbsoluteFill style={{background: '#0B1226'}}>
       <CameraMovement focus={[FORM.x, FORM.y]} keys={[{f: 0, zoom: 1.06}, {f: WF, zoom: 1.0, ease: EASE.inOut}, {f: end, zoom: 1.02}]}>
@@ -56,12 +57,12 @@ export const S7Improve: React.FC<{scene: TLScene}> = ({scene}) => {
               surname={{text: 'Whitfield', write: w1, color: '#15803D'}}
               street={{text: 'Pettigrew', write: w2, color: '#15803D'}}
               marks={[
-                {row: 1, ok: true, p: pop(f, WF, 30, {damping: 9, stiffness: 260})},
-                {row: 2, ok: true, p: pop(f, PG, 30, {damping: 9, stiffness: 260})},
+                {row: 1, ok: true, p: pop(f, TOGRI - 2, 30, {damping: 9, stiffness: 260})},
+                {row: 2, ok: true, p: pop(f, TOGRI + 4, 30, {damping: 9, stiffness: 260})},
               ]}
             />
           </g>
-          <AliCharacter x={ALI.x} y={ALI.y + up} scale={ALI.s} pose={pose} expression={expr} handL="open" handR={f >= TOGRI - 2 ? 'thumbsUp' : 'fist'} itemL={f < WF - 4 ? 'pen' : 'none'} talk={talkAmount(f, [L.a03])} headphones shadow={0} />
+          <AliCharacter x={ALI.x} y={ALI.y + up} scale={ALI.s} pose={pose} expression={expr} handL="open" handR={f >= TOGRI - 2 ? 'thumbsUp' : 'fist'} itemL={f < TOGRI - 8 ? 'pen' : 'none'} talk={talkAmount(f, [L.a03])} headphones shadow={0} />
           <Desk x={540} y={1420} width={980} toFloor />
         </Stage>
       </CameraMovement>
@@ -82,8 +83,7 @@ export const S7Improve: React.FC<{scene: TLScene}> = ({scene}) => {
           </div>
         </div>
       ) : null}
-      <DuckedSfx name="correct" at={WF} gainDb={-12} />
-      <DuckedSfx name="correct" at={PG} gainDb={-12} />
+      <DuckedSfx name="correct" at={TOGRI - 2} gainDb={-12} />
       <DuckedSfx name="success" at={BESH + 4} gainDb={-14} />
     </AbsoluteFill>
   );

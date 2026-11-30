@@ -1,28 +1,21 @@
 {
- "l01": {
+ "l03": {
   "hash": "3251d5a8b92aecb9",
   "text": "MANA BU ALI!",
   "voice": "narrator",
   "voice_id": "N3JyoAxu35CZFiDzoIoZ",
   "model": "eleven_v4"
  },
- "l02": {
+ "l01": {
   "hash": "b02431d86b1ffc48",
   "text": "Bugun Ali Listening'da hamma ismni to‘g‘ri eshitdi!",
   "voice": "narrator",
   "voice_id": "N3JyoAxu35CZFiDzoIoZ",
   "model": "eleven_v4"
  },
- "l03": {
+ "l02": {
   "hash": "345a23e59a4df97d",
   "text": "Lekin ball baribir ketdi. Nega?",
-  "voice": "narrator",
-  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
-  "model": "eleven_v4"
- },
- "l04": {
-  "hash": "53154a185f8f89d8",
-  "text": "Ro‘yxatga olish formasi. Familiya aytilyapti.",
   "voice": "narrator",
   "voice_id": "N3JyoAxu35CZFiDzoIoZ",
   "model": "eleven_v4"
@@ -55,20 +48,6 @@
   "voice_id": "N3JyoAxu35CZFiDzoIoZ",
   "model": "eleven_v4"
  },
- "l07": {
-  "hash": "129d23297bff2b8f",
-  "text": "Imlo xato bo‘lsa, javob hisoblanmaydi.",
-  "voice": "narrator",
-  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
-  "model": "eleven_v4"
- },
- "t01": {
-  "hash": "e14a9c473cac1bdd",
-  "text": "Ali, ism aytilsa, harf-harf yoz.",
-  "voice": "teacher",
-  "voice_id": "cfWx14ZbaEUT4BjIA5tH",
-  "model": "eleven_v4"
- },
  "t02": {
   "hash": "264cff9d311dc61d",
   "text": "Bir: tovushni emas, harflarni tingla. Ikki: double T degani, ikkita T.",
@@ -90,13 +69,6 @@
   "voice_id": "cfWx14ZbaEUT4BjIA5tH",
   "model": "eleven_v4",
   "note": "English letter names, checked with Scribe (eng)"
- },
- "l08": {
-  "hash": "64087b637c694e6d",
-  "text": "Ali mashq qildi: har harfni alohida yozdi.",
-  "voice": "narrator",
-  "voice_id": "N3JyoAxu35CZFiDzoIoZ",
-  "model": "eleven_v4"
  },
  "a03": {
   "hash": "71bb3356704dd60c",

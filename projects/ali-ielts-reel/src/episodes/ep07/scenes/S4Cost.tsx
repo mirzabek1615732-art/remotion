@@ -9,13 +9,12 @@ import {wordAt, type TLScene} from '../../buildTimeline';
 import {Stage} from '../../../scenes/Stage';
 import {BookingForm, Chip, ScoreTicker} from './common';
 
-/** 0:30 — the cost: two red crosses, the score ticks 32 → 30 with "-2"; misspelt = not counted. */
+/** 0:25 — the cost: two red crosses, the score ticks 32 → 30 with "-2"; the chip says misspelt = not counted. */
 export const S4Cost: React.FC<{scene: TLScene}> = ({scene}) => {
   const f = useCurrentFrame();
-  const L = scene.lines;
   const XATO = wordAt(scene, 'l06', 2);
-  const IMLO = L.l07.localFrom;
-  const HISOB = wordAt(scene, 'l07', 4);
+  const IMLO = XATO + 6;
+  const HISOB = wordAt(scene, 'l06', 1) + 6;
   const end = scene.durationInFrames;
   const drop = f >= XATO + 2;
   const lossP = tween(f, [XATO + 2, XATO + 34], [0, 1], (t) => t);

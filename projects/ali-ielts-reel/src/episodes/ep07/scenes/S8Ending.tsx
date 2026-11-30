@@ -5,51 +5,72 @@ import {AliCharacter, EXPRESSIONS, mixPose, POSES, type Pose} from '../../../com
 import {BurstBackground} from '../../../components/AnimatedBackground';
 import {AnimatedText} from '../../../components/AnimatedText';
 import {CameraMovement} from '../../../components/CameraMovement';
+import {TaskSheet} from '../../../components/Festive';
 import {AliXatosiCard, OpenLoopCard} from '../../../components/SeriesCards';
 import {EASE, pop, track, tween} from '../../../components/anim';
 import {COLORS} from '../../../theme';
 import {wordAt, type TLScene} from '../../buildTimeline';
 import {At, Stage} from '../../../scenes/Stage';
 import {ChoiceCard, FollowButton} from '../../ep06/scenes/common';
-import {F, LetterTiles} from './common';
+import {Chip, F, LetterTiles} from './common';
 
 /**
- * 0:58 — "HARFLAR yoki RAQAMLAR?" with A/B cards and comment bubbles; follow tap; "ALI BILAN IELTS O‘RGAN!";
- * the next-episode card (Ali's 190-word essay); last, the screenshot card "ALI XATOSI #7".
+ * 0:45 — right after the lesson, the next-episode teaser (Ali's 190-word essay, 8-QISM); then "HARFLAR yoki
+ * RAQAMLAR?" with A/B cards, comment bubbles and the follow tap; "ALI BILAN IELTS O‘RGAN!"; last, "ALI XATOSI #7".
  */
 export const S8Ending: React.FC<{scene: TLScene}> = ({scene}) => {
   const f = useCurrentFrame();
   const L = scene.lines;
+  const TEASE = L.l11.localFrom - 2;
+  const N190 = wordAt(scene, 'l11', 4);
+  const Q = L.l10.localFrom - 2;
   const HARF = wordAt(scene, 'l10', 3);
   const RAQ = wordAt(scene, 'l10', 5);
-  const LOOP = L.l11.localFrom - 2;
-  const CARD = L.l11.localTo + 4;
+  const TAP = RAQ + 12;
+  const BRAND = L.l10.localTo + 2;
+  const CARD = L.l10.localTo + 16;
   const end = scene.durationInFrames;
+  const teaseOut = tween(f, [Q - 6, Q], [0, 1], EASE.in);
   const a = pop(f, HARF - 2, 30, {damping: 11, stiffness: 190});
   const b = pop(f, RAQ - 2, 30, {damping: 11, stiffness: 190});
-  const out = tween(f, [LOOP - 6, LOOP + 4], [0, 1], EASE.in);
   const bubbles = [
-    {at: HARF + 10, x: 40, y: 1100, text: 'A! Harflar'},
+    {at: HARF + 6, x: 40, y: 1100, text: 'A! Harflar'},
     {at: RAQ, x: 690, y: 1100, text: 'B! 13 va 30'},
     {at: RAQ + 8, x: 640, y: 1190, text: 'Ikkalasi ham!'},
   ];
   const pose = track<Pose>(
     f,
     [
-      {at: 0, v: {...POSES.pointAtViewer, lookX: 0, lookY: 0}},
+      {at: 0, v: {...POSES.stand, armL: [20, 40], armR: [70, -40], lookX: 0.6, lookY: -0.6, headTilt: 8}},
+      {at: Q, v: {...POSES.pointAtViewer, lookX: 0, lookY: 0}, dur: 6},
       {at: HARF, v: {...POSES.stand, armL: [100, 30], armR: [20, 30], lookX: -0.8, lookY: -0.5, headTilt: -6}, dur: 6},
       {at: RAQ, v: {...POSES.stand, armL: [20, 30], armR: [100, 30], lookX: 0.8, lookY: -0.5, headTilt: 6}, dur: 6},
-      {at: LOOP, v: {...POSES.stand, armL: [20, 40], armR: [-20, -120], lookX: 0.3, lookY: -0.4, headTilt: 8}, dur: 6},
+      {at: BRAND, v: {...POSES.thumbsUp, armL: [20, 30], lookX: 0, lookY: 0, headTilt: 4}, dur: 5},
     ],
     mixPose,
   );
+  const sheet = pop(f, TEASE + 6, 30, {damping: 12, stiffness: 190});
   return (
     <AbsoluteFill style={{background: COLORS.navy}}>
-      <CameraMovement focus={[540, 1000]} keys={[{f: 0, zoom: 1.06}, {f: 10, zoom: 1.0, ease: EASE.out}, {f: end, zoom: 1.03}]}>
+      <CameraMovement focus={[540, 1000]} keys={[{f: 0, zoom: 1.06}, {f: 10, zoom: 1.0, ease: EASE.out}, {f: Q, zoom: 1.02}, {f: Q + 6, zoom: 1.0, ease: EASE.out}, {f: end, zoom: 1.03}]}>
         <Stage>
           <BurstBackground id="e7s8" a="#3B82F6" b="#1E3A8A" cy={900} />
-          {out < 1 ? (
-            <g opacity={1 - out}>
+          {/* teaser props: the essay sheet and the word count */}
+          {f < Q && sheet > 0.01 ? (
+            <g opacity={1 - teaseOut}>
+              <g transform={`translate(780 1180) scale(${0.72 * sheet}) rotate(8)`}>
+                <TaskSheet />
+              </g>
+              {f >= N190 - 2 ? (
+                <g transform={`translate(280 1150) scale(${pop(f, N190 - 2, 30, {damping: 9, stiffness: 240})}) rotate(-5)`}>
+                  <Chip text="190 / 250" sub="SO‘Z" bg={COLORS.red} fg={COLORS.white} size={58} />
+                </g>
+              ) : null}
+            </g>
+          ) : null}
+          {/* the question */}
+          {f >= Q && f < CARD ? (
+            <g>
               {a > 0.01 ? (
                 <g transform={`translate(290 ${800 + Math.sin(f / 9) * 8}) scale(${a * 0.88}) rotate(-4)`}>
                   <ChoiceCard label="HARFLAR" color={COLORS.blue} letter="A">
@@ -83,29 +104,34 @@ export const S8Ending: React.FC<{scene: TLScene}> = ({scene}) => {
               })}
             </g>
           ) : null}
-          <AliCharacter x={540} y={2090} scale={1.15} pose={pose} expression={f >= LOOP ? EXPRESSIONS.sheepish : EXPRESSIONS.excited} handL="open" handR={f < HARF ? 'point' : 'open'} headphones />
+          <AliCharacter x={540} y={2090} scale={1.15} pose={pose} expression={f < Q ? EXPRESSIONS.sheepish : f >= BRAND ? EXPRESSIONS.proud : EXPRESSIONS.excited} handL="open" handR={f >= Q && f < HARF ? 'point' : f >= BRAND ? 'thumbsUp' : 'open'} headphones />
         </Stage>
       </CameraMovement>
-      <At x={540} y={235}>
-        {f < LOOP - 2 ? (
-          <AnimatedText text={'HARFLAR|YOKI RAQAMLAR?'} from={2} stagger={Math.max(3, Math.round((RAQ - HARF) / 2))} entrance="pop" size={100} accentWords={['HARFLAR', 'RAQAMLAR?']} accent={COLORS.yellow} exitAt={LOOP - 8} />
-        ) : f < CARD ? (
-          <AnimatedText text={'ALI BILAN|IELTS O‘RGAN!'} from={LOOP} stagger={4} entrance="pop" size={100} accentWords={['IELTS']} accent={COLORS.yellow} />
-        ) : null}
-      </At>
-      {f < CARD ? (
-        <div style={{position: 'absolute', left: 0, right: 0, top: 1236, display: 'flex', justifyContent: 'center'}}>
-          <FollowButton f={f} at={RAQ - 2} tap={RAQ + 14} />
+      {/* teaser card, right after the lesson */}
+      {f < Q ? (
+        <div style={{opacity: 1 - teaseOut}}>
+          <OpenLoopCard at={TEASE} top={300} label="KEYINGI QISM" episode="8-QISM" lines={["Ali essay'ni 190 so‘zda", 'tugatdi. Examiner', 'nima deydi?']} accent={['190', 'Examiner']} />
         </div>
       ) : null}
-      {f < CARD ? <OpenLoopCard at={LOOP + 12} top={560} label="KEYINGI QISM" episode="8-QISM" lines={["Ali essay'ni 190 so‘zda", 'tugatdi. Examiner', 'nima deydi?']} accent={['190', 'Examiner']} /> : null}
+      <At x={540} y={235}>
+        {f >= Q && f < BRAND ? (
+          <AnimatedText text={'HARFLAR|YOKI RAQAMLAR?'} from={Q + 2} stagger={Math.max(3, Math.round((RAQ - HARF) / 2))} entrance="pop" size={100} accentWords={['HARFLAR', 'RAQAMLAR?']} accent={COLORS.yellow} exitAt={BRAND - 6} />
+        ) : f >= BRAND && f < CARD ? (
+          <AnimatedText text={'ALI BILAN|IELTS O‘RGAN!'} from={BRAND} stagger={3} entrance="pop" size={100} accentWords={['IELTS']} accent={COLORS.yellow} />
+        ) : null}
+      </At>
+      {f >= Q && f < CARD ? (
+        <div style={{position: 'absolute', left: 0, right: 0, top: 1236, display: 'flex', justifyContent: 'center'}}>
+          <FollowButton f={f} at={RAQ - 4} tap={TAP} />
+        </div>
+      ) : null}
       {f >= CARD ? <AbsoluteFill style={{background: 'rgba(11,18,38,0.82)'}} /> : null}
       <AliXatosiCard at={CARD} n={7} mistake="Tovushni yozdi" wrong="Witfeld" right="Whitfield" fix="ism aytilsa, harf-harf yoz" episode="7-QISM" top={420} />
+      <DuckedSfx name="whoosh" at={TEASE} gainDb={-14} />
       <DuckedSfx name="pop" at={HARF - 2} gainDb={-16} />
       <DuckedSfx name="pop" at={RAQ - 2} gainDb={-16} />
-      <DuckedSfx name="bubble_pop" at={HARF + 10} gainDb={-16} />
-      <DuckedSfx name="pop" at={RAQ + 14} gainDb={-14} />
-      <DuckedSfx name="whoosh" at={LOOP} gainDb={-14} />
+      <DuckedSfx name="bubble_pop" at={HARF + 6} gainDb={-16} />
+      <DuckedSfx name="pop" at={TAP} gainDb={-14} />
       <DuckedSfx name="stamp" at={CARD} gainDb={-10} />
     </AbsoluteFill>
   );

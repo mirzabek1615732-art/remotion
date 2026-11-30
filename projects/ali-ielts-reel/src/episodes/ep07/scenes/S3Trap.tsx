@@ -21,8 +21,8 @@ export const S3Trap: React.FC<{scene: TLScene}> = ({scene}) => {
   const f = useCurrentFrame();
   const L = scene.lines;
   const E = L.e02;
-  const DOUBLE = wordAt(scene, 'e02', 7);
-  const G = wordAt(scene, 'e02', 10);
+  const DOUBLE = wordAt(scene, 'e02', 3);
+  const G = wordAt(scene, 'e02', 6);
   const PANIC = L.a02.localFrom;
   const TMI = wordAt(scene, 'a02', 3);
   const UL1 = L.l05.localFrom + 2;

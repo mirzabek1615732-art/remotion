@@ -15,18 +15,19 @@ const PETTIGREW = ['P', 'E', 'T', 'T', 'I', 'G', 'R', 'E', 'W'];
 const T = {x: 850, y: 1960, s: 1.1};
 
 /**
- * 0:34 — Ustoz at the board. W-H-I-T-F-I-E-L-D lights up letter by letter; then the three steps:
+ * 0:27 — Ustoz at the board. W-H-I-T-F-I-E-L-D lights up letter by letter; then the three steps:
  * 1) listen for letters, not the sound; 2) "double T" = TT (P-E-T-T-I-G-R-E-W); 3) don't guess, listen again.
  */
 export const S5Reveal: React.FC<{scene: TLScene}> = ({scene}) => {
   const f = useCurrentFrame();
   const L = scene.lines;
-  const HARF = wordAt(scene, 't01', 3); // "harf-harf"
   const BIR = wordAt(scene, 't02', 0);
+  const HARF = wordAt(scene, 't02', 1); // "tovushni": the letters start lighting up
   const IKKI = wordAt(scene, 't02', 5);
   const DOUBLE = wordAt(scene, 't02', 6);
   const UCH = wordAt(scene, 't03', 0);
   const QAYTA = wordAt(scene, 't03', 3);
+  const SAVE = UCH + 22; // mid-video "saqlab qo‘y" beat on the steps card
   const end = scene.durationInFrames;
   // one letter every 5 frames from "harf-harf"; Pettigrew from "Ikki"
   const lit1 = Math.max(0, Math.min(9, Math.floor((f - HARF + 5) / 5)));
@@ -65,7 +66,7 @@ export const S5Reveal: React.FC<{scene: TLScene}> = ({scene}) => {
               <LetterTiles letters={PETTIGREW} lit={lit2} size={80} pair={f >= DOUBLE ? [2, 3] : null} pairLabel={f >= DOUBLE ? 'double T = TT' : undefined} pulse={lit2 < 9 ? 1 - ((f - IKKI + 5) % 4) / 4 : 0} />
             </g>
           ) : null}
-          <TeacherCharacter x={T.x} y={T.y} scale={T.s} face={face} lookX={pointing ? -0.8 : -0.2} lookY={pointing ? -0.6 : 0.1} headTilt={pointing ? -4 : 2} talk={talkAmount(f, [L.t01, L.t02, L.t03])} armR={pointing ? 'point' : 'down'} armL="hip" />
+          <TeacherCharacter x={T.x} y={T.y} scale={T.s} face={face} lookX={pointing ? -0.8 : -0.2} lookY={pointing ? -0.6 : 0.1} headTilt={pointing ? -4 : 2} talk={talkAmount(f, [L.t02, L.t03])} armR={pointing ? 'point' : 'down'} armL="hip" />
           {/* "listen again" replay icon on step 3 */}
           {f >= QAYTA - 2 ? (
             <g transform={`translate(160 ${1300}) scale(${pop(f, QAYTA - 2, 30, {damping: 9, stiffness: 240})}) rotate(${(f - QAYTA) * 4})`}>
@@ -90,6 +91,16 @@ export const S5Reveal: React.FC<{scene: TLScene}> = ({scene}) => {
           );
         })}
       </div>
+      {/* mid-video save beat: a bookmark stamp on the steps card */}
+      {f >= SAVE ? (
+        <div style={{position: 'absolute', left: 250, top: 1262, transform: `rotate(-6deg) scale(${pop(f, SAVE, 30, {damping: 8, stiffness: 260})})`, display: 'flex', alignItems: 'center', gap: 12, background: COLORS.red, border: `6px solid ${COLORS.ink}`, borderRadius: 18, padding: '8px 22px 8px 14px', boxShadow: '5px 7px 0 rgba(0,0,0,0.35)'}}>
+          <svg width={36} height={48} viewBox="0 0 36 48">
+            <path d="M 3 3 L 33 3 L 33 45 L 18 34 L 3 45 Z" fill={COLORS.yellow} stroke={COLORS.ink} strokeWidth={4} strokeLinejoin="round" />
+          </svg>
+          <div style={{fontFamily: F, fontWeight: 900, fontSize: 44, color: COLORS.white, whiteSpace: 'nowrap'}}>SAQLAB QO‘Y!</div>
+        </div>
+      ) : null}
+      <DuckedSfx name="stamp" at={SAVE} gainDb={-14} />
       <DuckedSfx name="ding" at={BIR - 2} gainDb={-16} />
       <DuckedSfx name="ding" at={IKKI - 2} gainDb={-16} />
       <DuckedSfx name="ding" at={UCH - 2} gainDb={-16} />

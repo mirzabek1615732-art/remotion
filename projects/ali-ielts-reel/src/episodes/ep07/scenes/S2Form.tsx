@@ -23,7 +23,7 @@ export const S2Form: React.FC<{scene: TLScene}> = ({scene}) => {
   const f = useCurrentFrame();
   const L = scene.lines;
   const E = L.e01;
-  const SPELL = wordAt(scene, 'e01', 4); // "W,"
+  const SPELL = wordAt(scene, 'e01', 1); // "W,"
   const WRITE = wordAt(scene, 'a01', 1); // "Vitfild!"
   const end = scene.durationInFrames;
   const formIn = pop(f, 2, 30, {damping: 14, stiffness: 150});
@@ -57,8 +57,8 @@ export const S2Form: React.FC<{scene: TLScene}> = ({scene}) => {
           <g transform={`translate(${FORM.x} ${FORM.y + (1 - formIn) * 600}) scale(${FORM.s}) rotate(${(1 - formIn) * 6})`}>
             <BookingForm surname={{text: 'Witfeld', write}} focus={f >= E.localFrom ? 1 : -1} />
           </g>
-          {f >= E.localFrom - 6 ? (
-            <g transform={`translate(${RECEPT.x} ${RECEPT.y}) scale(${pop(f, E.localFrom - 6, 30)})`}>
+          {f >= E.localFrom - 10 ? (
+            <g transform={`translate(${RECEPT.x} ${RECEPT.y}) scale(${pop(f, Math.max(-6, E.localFrom - 10), 30)})`}>
               <Receptionist t={f} level={speaking ? 1 : 0} r={100} />
             </g>
           ) : null}
