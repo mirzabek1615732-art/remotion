@@ -34,8 +34,8 @@ const TRANSITIONS: Record<string, {kind: TransitionKind; color: string; color2?:
   ending: {kind: 'shutter', color: COLORS.blue, color2: COLORS.yellow},
 };
 
-/** Caption band per scene, kept off faces (both characters stand low in the clash, so captions sit higher there). */
-const CAPTION_TOP: Record<string, number> = {hook: 1460, clash: 1260, reveal: 1460, padding: 1460, improve: 1460, ending: 1460};
+/** Caption band per scene, kept off faces: higher in the clash (both characters stand low), lower over the desk where Ali sits behind it. */
+const CAPTION_TOP: Record<string, number> = {hook: 1590, clash: 1260, reveal: 1460, padding: 1590, improve: 1590, ending: 1460};
 const subtitleTop = (f: number) => {
   const s = EP08.scenes.find((x) => f >= x.from && f < x.from + x.durationInFrames);
   return s ? CAPTION_TOP[s.id] : 1460;

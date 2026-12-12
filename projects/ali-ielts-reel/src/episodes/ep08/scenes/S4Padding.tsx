@@ -67,7 +67,7 @@ export const S4Padding: React.FC<{scene: TLScene}> = ({scene}) => {
             </g>
           ) : null}
           {f >= EXAM - 2 ? (
-            <g transform={`translate(780 ${1230}) scale(${pop(f, EXAM - 2, 30, {damping: 9, stiffness: 240})}) rotate(-5)`}>
+            <g transform={`translate(300 ${330}) scale(${pop(f, EXAM - 2, 30, {damping: 9, stiffness: 240})}) rotate(-5)`}>
               <Chip text="TAKRORLASH" sub="BALL BERMAYDI" bg={COLORS.red} fg={COLORS.white} size={46} />
             </g>
           ) : null}

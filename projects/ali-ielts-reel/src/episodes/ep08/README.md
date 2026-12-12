@@ -1,7 +1,11 @@
 # Episode 8: "Ali va IELTS Writing: 190 so‘z"
 
 1080×1920 · 30 fps · 25.0 s (749 frames) · composition `Ep08AliWriting`, thumbnail still `Ep08Thumbnail`.
-Caption: `CAPTION.md`.
+Outputs: `output/ep08_ali_writing.mp4` (mastered -16.0 LUFS, true peak -3.2 dBTP; music about 25 dB under the voice),
+`output/ep08_thumbnail.png`; caption `CAPTION.md`.
+
+Rendered with Google's Chrome for Testing headless shell 131 (Remotion's own download host was unreachable):
+`npx remotion render ... --browser-executable=<path>`; `scripts/qa-frames.mjs` reads the same path from `REMOTION_BROWSER`.
 
 ## Owner's changes for this episode
 - 25 seconds max (replaces the series' 55-second rule for this episode), a stronger hook, and comedy.

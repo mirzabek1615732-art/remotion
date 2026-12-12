@@ -90,7 +90,7 @@ export const S1Hook: React.FC<{scene: TLScene}> = ({scene}) => {
           ) : null}
           <AliCharacter x={ALI.x} y={ALI.y} scale={ALI.s} rotate={tip} squash={impactSquash(f, FALL + 8, 0.22)} pose={pose} expression={expr} handL="open" handR={pen ? 'fist' : f >= MANA - 4 ? 'thumbsUp' : 'open'} itemL={pen ? 'pen' : 'none'} shadow={1} />
           <Desk x={540} y={1440} width={980} toFloor />
-          <DustBurst x={360} y={1440} at={FALL + 6} count={12} spread={340} />
+          <DustBurst x={170} y={1430} at={FALL + 6} count={8} spread={220} />
           {/* the pen flies off when he slams it down */}
           {f >= DONE - 4 && f < DONE + 20 ? (
             <g transform={`translate(${620 + (f - DONE + 4) * 14} ${1320 - (f - DONE + 4) * 20 + (f - DONE + 4) ** 2 * 1.6}) rotate(${(f - DONE) * 30})`}>
