@@ -1,0 +1,198 @@
+{
+ "episode": "ep08",
+ "title": "ALI VA IELTS WRITING: 190 SO‘Z",
+ "voices": {
+  "narrator": {
+   "engine": "elevenlabs",
+   "voice_id": "AgD9yC0DyOI1g9AP3l45",
+   "name": "Javohir - Calm, Natural, Confident (ElevenLabs library; the old clone N3JyoAxu35CZFiDzoIoZ is not in the new account)",
+   "tempo": 1.2
+  },
+  "ali": {
+   "engine": "elevenlabs",
+   "voice_id": "xYNr7ASOv9x4zO9QtMy8",
+   "name": "Akmal - Reels & Shorts, raised +4 st with formants for a childish Ali",
+   "pitch": 4,
+   "tempo": 1.2
+  },
+  "teacher": {
+   "engine": "elevenlabs",
+   "voice_id": "cfWx14ZbaEUT4BjIA5tH",
+   "name": "Mirjalol - Calm, Confident",
+   "tempo": 1.2
+  }
+ },
+ "voice": {
+  "engine": "elevenlabs",
+  "model": "eleven_v4",
+  "note": "Generated through the ElevenLabs MCP (one take per line, audio tags in the prompt). Word timings come from ElevenLabs' own alignment (scripts/episode_voice_el.py), since the MMS aligner can't be installed in this sandbox."
+ },
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "hook",
+   "pre": 0.0
+  },
+  {
+   "id": "clash",
+   "pre": 0.0
+  },
+  {
+   "id": "reveal",
+   "pre": 0.0
+  },
+  {
+   "id": "padding",
+   "pre": 0.0
+  },
+  {
+   "id": "improve",
+   "pre": 0.0
+  },
+  {
+   "id": "ending",
+   "pre": 0.0
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "scene": "hook",
+   "voice": "narrator",
+   "text": "Ali essay'ni 190 so‘zda tugatdi... va ball tushdi!",
+   "prompt": "[dramatic] Ali essay'ni bir yuz to‘qson so‘zda tugatdi... va ball tushdi!",
+   "groups": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "highlight": [
+    "190",
+    "tushdi!"
+   ],
+   "gapAfter": 0.05,
+   "maxPause": 0.2
+  },
+  {
+   "id": "l02",
+   "scene": "hook",
+   "voice": "narrator",
+   "text": "MANA BU ALI!",
+   "prompt": "[excited] MANA BU ALI!",
+   "highlight": [
+    "ALI!"
+   ],
+   "gapAfter": 0.1
+  },
+  {
+   "id": "a01",
+   "scene": "clash",
+   "voice": "ali",
+   "text": "“Qisqalik, iste'dod singlisi-ku!”",
+   "prompt": "[proudly] Qisqalik, iste'dod singlisi-ku!",
+   "highlight": [
+    "singlisi-ku!”"
+   ],
+   "gapAfter": 0.12
+  },
+  {
+   "id": "t01",
+   "scene": "clash",
+   "voice": "teacher",
+   "text": "“Singlisi emas. 250 so‘z kerak!”",
+   "prompt": "[deadpan] Singlisi emas. Ikki yuz ellik so‘z kerak!",
+   "groups": [
+    1,
+    1,
+    3,
+    1,
+    1
+   ],
+   "highlight": [
+    "250"
+   ],
+   "gapAfter": 0.05
+  },
+  {
+   "id": "t02",
+   "scene": "reveal",
+   "voice": "teacher",
+   "text": "“Bir: reja tuz, to‘rtta paragraf. Ikki: har birida fikr, izoh va misol.”",
+   "prompt": "Bir: reja tuz, to‘rtta paragraf. Ikki: har birida fikr, izoh va misol.",
+   "highlight": [
+    "to‘rtta",
+    "fikr,",
+    "izoh",
+    "misol.”"
+   ],
+   "gapAfter": 0.1
+  },
+  {
+   "id": "a02",
+   "scene": "padding",
+   "voice": "ali",
+   "text": "“Very, very, very, very...”",
+   "prompt": "[rushing] Very, very, very, very...",
+   "highlight": [],
+   "gapAfter": 0
+  },
+  {
+   "id": "t03",
+   "scene": "padding",
+   "voice": "teacher",
+   "text": "“Takrorlama! Examiner ko‘radi!”",
+   "prompt": "[sternly] Takrorlama! Examiner ko‘radi!",
+   "highlight": [
+    "“Takrorlama!"
+   ],
+   "gapAfter": 0.1
+  },
+  {
+   "id": "a03",
+   "scene": "improve",
+   "voice": "ali",
+   "text": "“260 so‘z! Vaqtida!”",
+   "prompt": "[ecstatic] Ikki yuz oltmish so‘z! Vaqtida!",
+   "groups": [
+    3,
+    1,
+    1
+   ],
+   "highlight": [
+    "“260",
+    "Vaqtida!”"
+   ],
+   "gapAfter": 0.1
+  },
+  {
+   "id": "l03",
+   "scene": "ending",
+   "voice": "narrator",
+   "text": "Keyingi qism: “very good” kasalligi!",
+   "prompt": "[playful] Keyingi qism: very good kasalligi!",
+   "highlight": [
+    "“very",
+    "good”"
+   ],
+   "gapAfter": 0.1
+  },
+  {
+   "id": "l04",
+   "scene": "ending",
+   "voice": "narrator",
+   "text": "Sizga nima qiyin: G‘OYA yoki VAQT?",
+   "prompt": "Sizga nima qiyin: g‘oya yoki vaqt?",
+   "highlight": [
+    "G‘OYA",
+    "VAQT?"
+   ],
+   "gapAfter": 0.55
+  }
+ ],
+ "maxPause": 0.07
+}

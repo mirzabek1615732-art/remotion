@@ -1,0 +1,344 @@
+{
+ "lines": [
+  {
+   "id": "l01",
+   "file": "ep08/vo/l01.wav",
+   "duration": 3.823,
+   "placeholder": false,
+   "words": [
+    {
+     "text": "Ali",
+     "start": 0.0,
+     "end": 0.194
+    },
+    {
+     "text": "essay'ni",
+     "start": 0.36,
+     "end": 0.66
+    },
+    {
+     "text": "190",
+     "start": 0.794,
+     "end": 1.527
+    },
+    {
+     "text": "so‘zda",
+     "start": 1.594,
+     "end": 1.86
+    },
+    {
+     "text": "tugatdi...",
+     "start": 1.905,
+     "end": 2.524
+    },
+    {
+     "text": "va",
+     "start": 2.591,
+     "end": 2.857
+    },
+    {
+     "text": "ball",
+     "start": 3.124,
+     "end": 3.324
+    },
+    {
+     "text": "tushdi!",
+     "start": 3.391,
+     "end": 3.823
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "file": "ep08/vo/l02.wav",
+   "duration": 1.172,
+   "placeholder": false,
+   "words": [
+    {
+     "text": "MANA",
+     "start": 0.112,
+     "end": 0.312
+    },
+    {
+     "text": "BU",
+     "start": 0.379,
+     "end": 0.512
+    },
+    {
+     "text": "ALI!",
+     "start": 0.579,
+     "end": 1.172
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "file": "ep08/vo/a01.wav",
+   "duration": 1.892,
+   "placeholder": false,
+   "words": [
+    {
+     "text": "“Qisqalik,",
+     "start": 0.015,
+     "end": 0.682
+    },
+    {
+     "text": "iste'dod",
+     "start": 0.771,
+     "end": 1.171
+    },
+    {
+     "text": "singlisi-ku!”",
+     "start": 1.271,
+     "end": 1.892
+    }
+   ]
+  },
+  {
+   "id": "t01",
+   "file": "ep08/vo/t01.wav",
+   "duration": 2.386,
+   "placeholder": false,
+   "words": [
+    {
+     "text": "“Singlisi",
+     "start": 0.053,
+     "end": 0.453
+    },
+    {
+     "text": "emas.",
+     "start": 0.653,
+     "end": 0.97
+    },
+    {
+     "text": "250",
+     "start": 1.039,
+     "end": 1.796
+    },
+    {
+     "text": "so‘z",
+     "start": 1.829,
+     "end": 1.996
+    },
+    {
+     "text": "kerak!”",
+     "start": 2.062,
+     "end": 2.386
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "file": "ep08/vo/t02.wav",
+   "duration": 4.363,
+   "placeholder": false,
+   "words": [
+    {
+     "text": "“Bir:",
+     "start": 0.0,
+     "end": 0.374
+    },
+    {
+     "text": "reja",
+     "start": 0.44,
+     "end": 0.707
+    },
+    {
+     "text": "tuz,",
+     "start": 0.74,
+     "end": 1.087
+    },
+    {
+     "text": "to‘rtta",
+     "start": 1.112,
+     "end": 1.345
+    },
+    {
+     "text": "paragraf.",
+     "start": 1.412,
+     "end": 1.905
+    },
+    {
+     "text": "Ikki:",
+     "start": 1.993,
+     "end": 2.342
+    },
+    {
+     "text": "har",
+     "start": 2.409,
+     "end": 2.476
+    },
+    {
+     "text": "birida",
+     "start": 2.542,
+     "end": 2.809
+    },
+    {
+     "text": "fikr,",
+     "start": 2.876,
+     "end": 3.292
+    },
+    {
+     "text": "izoh",
+     "start": 3.344,
+     "end": 3.677
+    },
+    {
+     "text": "va",
+     "start": 3.744,
+     "end": 3.877
+    },
+    {
+     "text": "misol.”",
+     "start": 3.944,
+     "end": 4.363
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "file": "ep08/vo/a02.wav",
+   "duration": 1.459,
+   "placeholder": false,
+   "words": [
+    {
+     "text": "“Very,",
+     "start": 0.267,
+     "end": 0.367
+    },
+    {
+     "text": "very,",
+     "start": 0.4,
+     "end": 0.633
+    },
+    {
+     "text": "very,",
+     "start": 0.667,
+     "end": 0.9
+    },
+    {
+     "text": "very...”",
+     "start": 0.933,
+     "end": 1.459
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "file": "ep08/vo/t03.wav",
+   "duration": 1.597,
+   "placeholder": false,
+   "words": [
+    {
+     "text": "“Takrorlama!",
+     "start": 0.037,
+     "end": 0.633
+    },
+    {
+     "text": "Examiner",
+     "start": 0.638,
+     "end": 1.171
+    },
+    {
+     "text": "ko‘radi!”",
+     "start": 1.238,
+     "end": 1.597
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "file": "ep08/vo/a03.wav",
+   "duration": 2.265,
+   "placeholder": false,
+   "words": [
+    {
+     "text": "“260",
+     "start": 0.033,
+     "end": 1.033
+    },
+    {
+     "text": "so‘z!",
+     "start": 1.133,
+     "end": 1.464
+    },
+    {
+     "text": "Vaqtida!”",
+     "start": 1.596,
+     "end": 2.265
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "file": "ep08/vo/l03.wav",
+   "duration": 2.227,
+   "placeholder": false,
+   "words": [
+    {
+     "text": "Keyingi",
+     "start": 0.056,
+     "end": 0.356
+    },
+    {
+     "text": "qism:",
+     "start": 0.389,
+     "end": 0.875
+    },
+    {
+     "text": "“very",
+     "start": 0.941,
+     "end": 1.208
+    },
+    {
+     "text": "good”",
+     "start": 1.341,
+     "end": 1.541
+    },
+    {
+     "text": "kasalligi!",
+     "start": 1.608,
+     "end": 2.227
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "file": "ep08/vo/l04.wav",
+   "duration": 2.512,
+   "placeholder": false,
+   "words": [
+    {
+     "text": "Sizga",
+     "start": 0.0,
+     "end": 0.333
+    },
+    {
+     "text": "nima",
+     "start": 0.367,
+     "end": 0.6
+    },
+    {
+     "text": "qiyin:",
+     "start": 0.633,
+     "end": 1.038
+    },
+    {
+     "text": "G‘OYA",
+     "start": 1.105,
+     "end": 1.505
+    },
+    {
+     "text": "yoki",
+     "start": 1.705,
+     "end": 2.038
+    },
+    {
+     "text": "VAQT?",
+     "start": 2.138,
+     "end": 2.512
+    }
+   ]
+  }
+ ]
+}
